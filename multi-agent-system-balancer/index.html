@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MULTI-AGENT SYSTEM BALANCER - META-ANALYZER</title>
+<meta name="description" content="A decentralized agent-based scheduler for Cloud systems, based on service allocation negotiation between nodes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meta-Analyzer">
+<meta property="og:title" content="MULTI-AGENT SYSTEM BALANCER - META-ANALYZER">
+<meta property="og:description" content="A decentralized agent-based scheduler for Cloud systems, based on service allocation negotiation between nodes.">
+<meta property="og:url" content="https://www.meta-analyzer.com/multi-agent-system-balancer/">
+<meta property="og:image" content="https://www.meta-analyzer.com/img/og.png">
+<link rel="canonical" href="https://www.meta-analyzer.com/multi-agent-system-balancer/">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../img/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../img/favicon-192.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="topbar"><div class="wrap"><span class="mail"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h14v10H1zm1.5 1.5L8 9l5.5-4.5zM2.5 6v5.5h11V6L8 10.5z" fill-rule="evenodd"/></svg><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#108;&#115;&#108;&#105;&#119;&#107;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#108;&#115;&#108;&#105;&#119;&#107;&#111;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a></span><a class="li" href="https://www.linkedin.com/company/meta-analyzer/" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3v8H2zm1.5-4.5a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM7 6h3v1.2Q11 6 12.5 6Q15 6 15 9v5h-3V9.5q0-1-1-1t-1 1V14H7z"/></svg></a></div></div>
+<nav class="wrap"><a class="brand" href="../">META-ANALYZER</a><button type="button" aria-expanded="false" aria-controls="menu">&#9776; MENU</button><ul id="menu"><li><a href="../about/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zM7 4h2v2H7zm0 3h2v5H7z" fill-rule="evenodd"/></svg>ABOUT</a></li><li><a href="../methods/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h3v6H2zm4.5-6h3v12h-3zM11 6h3v8h-3z"/></svg>METHODS</a></li><li class="has-sub"><a href="../projects/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2h4a1 1 0 011 1v1h3v9H2V4h3V3a1 1 0 011-1zm0 2h4V3H6z" fill-rule="evenodd"/></svg>PROJECTS</a><button type="button" class="fold" aria-expanded="false" aria-label="Show the list of projects"></button><ul class="sub"><li><a href="../nlp-based-cluster-allocation-directives/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>NLP ALLOCATION DIRECTIVES</a></li><li><a href="../drone-delivery-queue/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>DRONE DELIVERY QUEUE</a></li><li><a href="../e-streams-cluster/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>E-STREAMS CLUSTER</a></li><li><a href="../fintech-robo-adviser/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>FINTECH ROBO-ADVISER</a></li><li><a href="../edge-prototype/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>EDGE PROTOTYPE</a></li><li><a href="../unhcr-erff-validation/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>UNHCR ERFF VALIDATION</a></li><li><a href="../single-sign-on-service/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>SINGLE SIGN-ON SERVICE</a></li><li><a href="../ai-driven-load-balancer/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>AI-DRIVEN LOAD BALANCER</a></li><li><a href="../accurate-cloud-simulator/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>ACCURATE CLOUD SIMULATOR</a></li></ul></li><li><a href="../core-team/"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="4" r="2.5"/><circle cx="3" cy="6" r="1.8"/><circle cx="13" cy="6" r="1.8"/><path d="M4.5 14V9q3.5-3 7 0v5zM0 12V9q2-2 3.5 0v3zm12.5 0V9q1.5-2 3.5 0v3z"/></svg>CORE TEAM</a></li><li><a href="../contact/"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1l3 1 1 3-2 1.5q1.5 3 4.5 4.5L11 9l3 1 1 3-2 2C6 15 1 9 1 3z"/></svg>CONTACT</a></li></ul></nav>
+</header>
+<div class="titlebar"><div class="wrap"><h1>MULTI-AGENT SYSTEM BALANCER</h1></div></div><main id="main" class="wrap page with-side"><div class="col">
+			
+<h2>1. INTRODUCTION</h2>
+
+
+
+<p>Cloud computing has become a very widespread phenomenon in daily lives, especially if we consider how accepted smartphones are. A typical phone application is heavily dependent on infrastructure and remote processing capabilities Clouds deliver. Also, in desktop computer’s programs area, a significant number of applications have been moved into Software-as-a-Service model, where desktop serves only as a client, but actual processing in done on a remote Cloud, e.g.: business subscriptions for Microsoft Office 365 offer access to cloud-hosted versions of Office programs. Therefore, the current world is more and more reliant on Cloud computing.</p>
+
+
+
+<p>A variety of vendors, services and business models have created an extremely complex environment. The latest developments in Cloud technologies gravitate toward federated, inter-Cloud cooperative models and, therefore, already very complex solutions are destined to become even more complex. It’s is also a very competitive market. A recent rise in Big Data systems fuelled a growth in demand of cheap computing power; however, a number of vendors joined and market offering computing services has greatly expanded Prices have also been driven down and, as of 24 July 2018, the cost of renting a general-use instance of 16-core machine with 64GB memory was 80 cents per hour (data from aws.amazon.com/ec2/pricing website).</p>
+
+
+
+<p>The main difference between a Cluster and a Cloud is business model and access. Clusters were traditionally available only to a very limited number of institutions and corporations, who pooled their resources in order to get advantage of scale of computing. Public generally did not have access to computing capabilities of Clusters.</p>
+
+
+
+<p>Because access to Clusters was very restricted and incoming workload was planned well in advance, it was practical to centralize task scheduling and system management functions. Therefore, a centralized architecture was generally used a base for Cluster management software, such as SLURM [61], Univa Grid Engine [16], Google’s Borg [44], etc.</p>
+
+
+
+<p>Cluster schedulers evolved from a sequential processing of allocation decisions in a loop (e.g. SLURM) toward more parallel solutions [44]:</p>
+
+
+
+<ul><li>Statically partitioned scheduling in which the exclusive sets of machines in a Cluster are dedicated to certain types of workload and the resulting specialized partitions are managed separately. The example of such design is Microsoft’s Quincy [39]. The main criticism of the static partitioning is inflexibility – a homologous workload might result in a part of scheduler being relatively idle, while other nodes are very active.</li><li>Two-level architecture in which a Cluster is partitioned dynamically by a central coordinator. The actual task allocations take place at the second level of architecture in one of the specialized schedulers. The first two-level scheduler was Mesos [20] in which resources are distributed to the frameworks in the form of ‘offers’ made by Mesos Master. Scheduling frameworks have autonomy in deciding which resources to accept and which tasks to run on them. The mechanism used causes resources to remain locked while the resources offer is being examined by a specialized scheduler. This means the benefits from parallelization are limited due to pessimistic locking. In addition, the schedulers do not coordinate between each other and must rely on a centralized coordinator to make them offers, which further restricts their visibility of the available resources in the Cluster.</li><li>Shared state is the most recent design, used in Google’s Borg [44] and Microsoft’s Apollo [7]. The concept behind this architecture is to deploy several schedulers working in parallel. The scheduler instances are using a shared object with a state of available resources; however, the resource offers are not locked during scheduling decisions (optimistic concurrency control). In the case of a conflict, when two or more schedulers allocated jobs to the same resources, all involved jobs are returned to the jobs queue and scheduling is re-tried.</li><li></li></ul>
+
+
+
+
+
+
+
+<p>This research focuses on the next type of scheduler architecture, which expands on the shared state scheduler concept where the scheduling logic is processed in parallel but still within a specific entity. The key novelty of the presented design is the distribution of the scheduling logic’s processing to Cluster nodes themselves – this approach eliminates the requirement that all allocation decisions have to be synchronized and aggregated into a single state. Such a solution should scale beyond the limits of the currently deployed Clusters orchestration software while preserving or bettering the workload throughput and quality of centralized scheduler’s allocations. The key objective of this research was to experimentally evaluate performance advances emerging out of the designed solution.</p>
+
+
+
+<p>One of the most developed and published Cluster managers is Google’s Borg system which represents the shared state scheduler architecture. When allocating a task, Borg’s scheduler is scoring a set of available nodes (best-fit algorithm) and selects the most feasible machine for this task. The central module of Borg architecture is BorgMaster, which maintains an in-memory copy of most of the state of the cell. Each machine in a cell is running BorgLet, an agent process responsible for starting and stopping tasks and also restarting them if they fail. A single BorgMaster controller is able to manage a cell of more than 12k machines (highest value is not specified). Google’s engineers achieved this impressive result by a number of optimizations and, so far, they’ve managed to eliminate or work around virtually every limitation they have approached [51]. Nevertheless, a centralized architecture is a limitation within a current design of a Cloud.</p>
+
+
+
+<p>One might also ask a fundamental question – do Cloud systems really require more inter-connected nodes in one cell? Computing power of 12k machines working together is already a very considerable force and, barring few exceptions, it’s highly unlikely that an application would require such a processing power. However, in recent years, software development is trending toward Big Data systems. Big Data systems are characterized by a high degree of parallelism. A typical Big Data system design is based on a distributed file system, where nodes have dual function of storing data as well as processing it. One process of such system might need to crunch thousands of TBs of data split across thousands of nodes. Even with ideal allocation of Big Data tasks, where every task is processing data only available locally (i.e. locality optimization), a single node would still need to process GBs of data locally. Therefore, the answer to the above question is yes – it’s highly likely that we will require larger computing cells in the near future.</p>
+
+
+
+<p>Therefore, if centralized architecture has its ultimate scalability limits, we shall consider alternative approaches. In this paper we present a working prototype of decentralized Cloud manager – Multi-Agent System Balancer (MASB), which relies on a network of software agents to organically distribute and manage good system load. MASB prototype has been built on top of Accurate Google Cloud Simulator (AGOCS) framework [48] and such all research and development has been continuously tested on a real-world workload traces from the Google Cluster Data (GCD) project [19].</p>
+
+
+
+<p>The main novel aspects of this approach were to co-operatively schedule the incoming tasks by a network of software agents, which allows running programs to be offloaded to alternative system nodes on the fly, in addition to designing algorithms capable of proactively managing a workload in such a dynamic environment. Thus, this research breaks with the concept that the execution of a task in a cluster is immovable or unstoppable, and instead examines the available technology to implement such a strategy.</p>
+
+
+
+<p>Furthermore, moving away from the concept of the centralized load balancing and offloading the actual scheduling logic to the nodes themselves resulted in more time available for the execution of allocation routines. As such, more sophisticated algorithms could be deployed, such as metaheuristic methods. Since none of the commercially available cluster schedulers realize such features, the objective of this research was to implement a working prototype for the Cloud load balancer, and to evaluate their performance advances emerging out of the designed solution.</p>
+
+
+
+<p>The remaining of this paper is organized as follows. Section 2 provides introduction to agent systems and a brief of research history how they have been used to schedule tasks. Section 3 describes MASB’s design principles, defines scope of project and lists all main used technologies. Section 4 has details about MASB architecture and its objects. Section 5 describes in detail the allocation negotiation protocol that is used between system components to allocate new task or re-allocate existing task on a node. Section 6 present allocation score functions, which are modeling distribution of tasks and their allocations across nodes through tasks’ lifecycles. Section 7 specifies experiments, which were performed as a part of his research and provides a discussion on achieved results. Section 8 describes competitive solutions. In section 9, important optimizations and lessons learned are presented.</p>
+
+
+
+<h2>2. LOAD BALANCING WITH AGENTS</h2>
+
+
+
+<p>Agent technologies can be dated back to 1992 [42], at which point it was predicted that intelligent agent would become the next mainstream computing paradigm. Agents were described as the most important step in software engineering, representing a revolution in software [18]. Since its inception, the field of multi-agent systems has experienced an impressive evolution, and today it is an established and vibrant field in computer studies. The software agents research field spans many disciplines, including mathematics, logic, game theory, cognitive psychology, sociology, organisational science, economics, philosophy, and so on [54]. Agents are considered to be a viable solution for large-scale systems, for example through spam-filtering and traffic light control [9], or by managing an electricity gird [8].</p>
+
+
+
+<p>It is difficult to argue for any precise definition of an agent, with the research literature seeming to suggest that there are four key properties of an Agent [13][15][56], namely:</p>
+
+
+
+<ul><li>Autonomy when allowing agents to operate without direct human intervention;</li><li>Social ability when agents communicate and interact with other agents;</li><li>Reactivity when agents actively perceive their environment (physical or digital) and act on its changes;</li><li>Proactiveness when agents not only dynamically respond to changes in environments but are also able to take initiative and exhibit goal-oriented behavior as well as real-time communications.</li></ul>
+
+
+
+
+
+
+
+<p>A software agent it is generally defined as being of acting independently of its user in order to accomplish tasks on behalf of its user [36]. An agent can be described as a being which is supposed to act intelligently according to environmental changes and the user’s input [17].</p>
+
+
+
+<p>Software agents are found across many computer science disciplines, including AI, decentralized systems, self-organizing systems, load balancing and expert systems [18][30]. Previous research has also shown that by deploying agents it is possible to achieve good global system performance [34] and attain dynamic adaptation capability [23].</p>
+
+
+
+<p>Agents were also found to be useful for the performance monitoring of distributed systems [10]. Several additional benefits may also be achieved, including more cost-effective resource planning [11], a reduction of network traffic [32], the autonomous activities of the agents [17], and decentralized network management [59]. Multi-agent systems were also successfully used for forecasting demand and then adapting the charging schedule for electric cars [58], and also to effectively coordinate emergency services during crisis [37]. [40] presents an agent-based framework to model procurement operations in India. The most state-of-art research generally focuses on negotiation protocols and communications [28][31][53][57].</p>
+
+
+
+<p>Agent-based systems generally rely on decentralized architecture [22][31][46][53], considering it to be more reliable. However, those schemas require complex communication algorithms, with negotiation protocols often being required for distributed architecture to attain a good level of performance [6][57][59].</p>
+
+
+
+<p>The idea of job scheduling with agents is not new; a single-machine multi-agent scheduling problem was introduced in 2003 [3][4]. Since this time, the problem has been extended and exists in several variations, such as deteriorating jobs [26], the introduction of weighted importance [35], scheduling with partial information [27], global objective functions [50], and adding jobs’ release times and deadlines [60]. A suitable taxonomy of multi-agent scheduling problems in presented in [38].</p>
+
+
+
+<p>The research on workload sharing via agents has a long history, with the papers below in particular having influenced the design of the MASB:</p>
+
+
+
+<ul><li>[43] presents a study concerning a multi-agent system in which all decision making is performed by a learning AI. The likeness of selection of a particular node for the processing of a given task depends on the past capacity of this node. The Agent’s AI uses only locally-accessible knowledge, meaning that it does not rely on information shared by other agents.</li><li>[14] introduces Challenger, a multi-agent system, in which agents communicate with each other to share their available resources in an attempt to utilize them more fully. In Challenger, agents act as buyers and sellers in a resources marketplace, always trying to maximize their own utility. MASB follows a similar pattern, where nodes try to maximize their utilization (via score system).</li><li>[6] shows that cooperative negotiation between agents representing base stations in a mobile cellular network can lead to a near global optimal coverage agreement within the context of the whole cellular network. Instead of using a negotiation model of alternating offers, several possible local hypotheses are created, based on which parallel negotiations are initiated. The system commits to the best agreement found within a defined timeline. The cooperative model in which agents negotiate between themselves is the base of the distributed scheduling presented in this research.</li><li>[23] proposes a load-balancing scheme in which a mobile agent pre-reserves resources on a target machine prior to the occurrence of the actual migration. The system also prevents excessive centralization through the implementation of a mechanism whereby when the workload processed on a particular machine exceeds a certain threshold, this machine will attempt to offload its agents to neighboring machines.</li><li>[12] describes a solution in which agents representing a local grid resource uses past application performance data and iterative heuristic algorithms to predict the application’s resource usage. In order to achieve a globally-balanced workload, agents cooperate with each other using a Point-to-Point (P2P) service advertisement and discovery mechanism. Agents are organized into a hierarchy consisting of agents, coordinators and brokers, who are at the top of the entire agent hierarchy. The authors conclude that for local grid load balancing, the iterative metaheuristic algorithm is more efficient than simple algorithms such as FCFS.</li><li>[21] details a solution built on top of the ant colony algorithm, a solution which takes its inspiration from the metaphor of real ants searching for food. ‘Ants’ are software objects that can move between nodes managed by agents. A move between nodes which is managed by the same agent is less costly. Ants explore paths between nodes, marking them with different pheromone strength. Whenever an Ant visits a node, the agent managing it saves the recorded tour and updates its own database. Ants who subsequently visit this node read its current knowledge, meaning they have the potential to exchange information in this environment, which adds to the predictability of the whole solution.</li></ul>
+
+
+
+
+
+
+
+<h2>3. MASB DESIGN PRINCIPLES</h2>
+
+
+
+<p>The MASB project has been developed over several years, during which time it has undergone many changes in terms of both the technology used and the design of the architecture. This has included, for example, migration from Java to Scala, the change from thread pools to an Akka Actors/Streams framework, and the introduction and use of concurrency packages and non-locking object structures. However, the main design principles have not been altered and are presented below:</p>
+
+
+
+<ul><li>To provide a stable and robust (i.e. no single point of failure) load balancer and scheduler for a Cloud-class system;</li><li>To efficiently reduce the cost of scaling a Cloud-class system so that it can perform in an acceptable manner on smaller clusters (where there are tens of nodes) as well on huge installations (where there are thousands of nodes);</li><li>To provide an easy way of tuning the behaviors of a load balancer where the distribution of tasks across system nodes can be controlled.</li></ul>
+
+
+
+
+
+
+
+<p>Many other Cluster managing systems, such as Google’s Borg [51], Microsoft’s Apollo [7] and Alibaba’s Fuxi [63], were built around the concept of the immovability and unstoppability of a task’s execution. This means that once a task is started it cannot be re-allocated: it can only be stopped/killed and restarted on an alternative node.</p>
+
+
+
+<p>This design is particularly well suited when there is a high task churn, as observed in Apollo or Fuxi where tasks are generally short-lived, meaning that the system’s scheduling decisions do not have a lasting impact. However, in order to support a mixed workload which features both short-lived batch jobs and long-running services, alternative solutions needed to be developed. One such solution is the resource recycling routines present in Borg wherein resources allocated to production tasks but not currently employed are used to run non-production applications [51].</p>
+
+
+
+<p>MASB takes advantage of virtualization technology features, namely Virtual Machine Live Migration (VM-LM), to dynamically re-allocate overloading tasks. VM-LM allows programs which are running to be moved to an alternative machine without stopping their execution. As a result, a new type of scheduling strategy can be created which allows for the continuous re-balancing of the cluster’s load. This feature is especially useful for long-term services which initially might not be fitted to the most suitable node, or where their required resources or constraints change. Nevertheless, this design creates a very dynamic environment in which it is insufficient to schedule a task only once. Instead, a running task has to be continuously monitored and re-allocated if the task’s current node cannot support its execution any longer.</p>
+
+
+
+<p>The design of MASB relies on a number of existing tools and frameworks. The main technologies used are listed below:</p>
+
+
+
+<ul><li>Decentralized software agents – a network of independent AI entities that can negotiate between each other and allocate Cloud workload between them. In MASB, specialized agents control nodes and manage the system workload. Due to the decentralized nature of MASB, there is no complete up-to-date system state. Instead, yet another type of agent is responsible for caching the nodes’ statistics and providing an interface whereby a set of candidate nodes which a particular task can be migrated to can be requested.</li><li>Metaheuristic selection algorithms – while the majority of the processing of load balancing logic is done via negotiation between agents, a few system processes are handled locally. One such example is that when an agent discovers its node is overloaded, it will select a subset of its tasks which it will attempt to migrate out. This selection is performed by Tabu Search (TS) algorithm.</li><li>VM-LM which allows the transfer of a running application within the Virtual Machine (VM) instance to an alternative node without stopping its execution. The vendors’ strategy is to implement mixed production and low-priority jobs on a single machine. While production jobs are idler, low-priority jobs consume the nodes’ resources. However, when production job resources need to be increased, the low-priority jobs are killed. The non-production jobs in Google Cluster [51] and the spot-instances in Amazon EC2 [52] use such an approach. MASB takes advantage of VM-LM to offload tasks without stopping their execution, collecting information about tasks in order to estimate the VM-LM cost of such a task.</li><li>Functional programming language Scala and accompanying libraries – due to the decentralized design and loose coupling between the system’s components, the implementation language is of secondary importance. However, load balancing algorithms require a significant amount of tuning, especially if the Cloud is designed to have a high utilization of available resources. This would mean that resource waste is low, and therefore the cost-per-job execution is also low. Due to the complexity of inner-system relations and dependencies, a high-fidelity simulation environment is necessary to evaluate the expected performance of a given configuration and implemented changes before is deployed to a production system, e.g. the FauxMaster simulator used by Google Engineers [51]. In this implementation, Akka Actors framework was selected as the core parallelization technology.</li></ul>
+
+
+
+
+
+
+
+<h2>4. MASB ARCHITECTURE</h2>
+
+
+
+<p>The experiments in [49] that used a centralized load balancer based on metaheuristic algorithms demonstrated that, due to the high overheads of these algorithms, a scheduling strategy implemented on a single machine is highly unlikely to efficiently manage a large number of tasks. Therefore, MASB has been built around the concept of a decentralized load balancing architecture, an architecture which could scale well beyond the limits of a centralized scheduler.</p>
+
+
+
+<p>Figure 1 visualizes the communications’ flow within MASB system:</p>
+
+
+
+<figure><a class="zoom" href="../img/agents_communication_transparent-1600.webp"><img src="../img/agents_communication_transparent-1600.webp" width="1024" height="710" alt="Broker agents exchanging messages with each other and with node agents, each node agent managing one node." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 1. MASB communications’ flow</em></p>
+
+
+
+<p>MASB relies on a network of software agents to organically distribute and manage the sizeable system load. All communication between the agents is performed via a specialized stateless P2P protocol which promotes loose coupling. Two types of agents are deployed: Node Agent (NA) and Broker Agent (BA). NAs are supervising system nodes, are responsible for keeping those nodes stable. NAs actively monitor the used resources on their nodes (1) and periodically forward this information to the subnetwork of BAs (2). BAs continuously exchange nodes’ load information between themselves (3) and, therefore, effectively cache the state of the computing cell.</p>
+
+
+
+<p>NA contains an AI module which is based on a metaheuristic algorithm TS. It manages a workload on a node. When an NA detects that its node is overloaded, it will attempt to find an alternative node for overloading tasks with the help of Service Allocation Negotiation (SAN) protocol (the details can be found in section 5). The first step of SAN communication is to retrieve alternative nodes from BA (4). BAs provide a query-mechanism for NAs, which returns a set of candidate nodes for the migrations of tasks. However, because the information found in BAs is assumed to be outdated, once the NA completes this step, it communicates directly with their NAs so as to re-allocate this task (5).</p>
+
+
+
+<p>The following two subsections describe the types of agents noted and detail their responsibilities. The annotated arrows 2 to 5 in Figure 1 correspond to inter-agent communications – messages that are exchanged within the system are detailed in subsection 4.3.</p>
+
+
+
+<h3>4.1. NODE AGENT</h3>
+
+
+
+<p>Every node in the system has a dedicated instance of NA. NA continuously monitors the levels of defined resources and periodically reports the state of its node and levels of utilized resources to BAs. Should any of the monitored resources be over-allocated, NA will initialize SAN process. In addition, NA performs the following functions:</p>
+
+
+
+<ul><li>Accept/deny task migration requests – NA listens to task migration requests, and accepts or denies them. This routine is simple, with NA projecting its resource availability with that task as follows: projected allocation of resources = current allocation of resources (existing tasks which also includes tasks being migrated out from this node) + all tasks being migrated to this node + requested task (from request). If the projected resources do not overflow the node, the task is accepted and the migration process is initiated. The source node does not relinquish ownership of the task while it is being re-allocated, meaning that source node is regarded as a primary supplier of the service until the migration process successfully completes. It should be noted that during task migration, its required resources are allocated twice, to both the source node and the target node.</li><li>Task migration – after accepting the task migration request, NA immediately starts listening for incoming VM-LM. In order to perform task migration, NA must have access to the administrative functions of VM and be able to initiate VM-LM to another node. This functionality can be either implemented by the calls of the VM manager API or by executing the command line command. This process may vary considerably per VM vendor.</li></ul>
+
+
+
+
+
+
+
+<h3>4.2. BROKER AGENT</h3>
+
+
+
+<p>BA is responsible for storing and maintaining information about nodes’ online status and their available resources. BA is a separate process which can coexist with NA on the same node since its operations are not computing-intensive. BA has two main purposes in the system. These are outlined below:</p>
+
+
+
+<ul><li>Nodes resources utilization database – NA periodically reports to its BA about the state of its node and available resources. BA stores all this data and can query them on demand. Every node entry is additionally stored with its timestamp, showing how long ago the data were updated. It has additional protection against the node silently going offline, for example through hardware malfunction or the network becoming unreachable, in that if this entry is not updated for five minutes, the node is assumed to be offline and entry is removed. This means that it will not be returned as the candidate node.</li><li>Evaluating candidate nodes for a task migration – BA listens for requests and computes a list of candidate nodes for a task migration. In order to create a list of candidate nodes, BA retrieves nodal data from the local cache and then scores them using Allocation Scoring Function. BA scores the future state of the system as if task migration were being carried out. After scoring all the cached nodes, BA selects a configured number of candidate nodes with the highest score and sends them back to the asking node. In this research this number was set to fifteen candidate nodes, wherein higher numbers failed to yield superior results.</li></ul>
+
+
+
+
+
+
+
+<h3>4.3. MESSAGE TYPES</h3>
+
+
+
+<p>In order to avoid costly broadcasts, since broadcast packages need to be rerouted through a whole network infrastructure consuming the available bandwidth, both NA and BA always communicate P2P. Agent-to-agent interactions follow the ‘request-response’ pattern, in which each request object has one or more matching response objects. The message objects carry additional metadata such as fitness value (see formula subsection 5.1), forced migration flag, and detailed node and task information. Section 5 explains the process in which messages are exchanged, while the subsections 5.1 to 5.4 show detailed samples of such objects. In the system there are several types of requests and responses between agents outlined in Table 1 below:</p>
+
+
+
+<figure><a class="zoom" href="../img/message_types_transparent-1600.webp"><img src="../img/message_types_transparent-1600.webp" width="1024" height="393" alt="Table of the request and response message types with their descriptions." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 1. Message types</em></p>
+
+
+
+<h2>5. SERVICE ALLOCATION NEGOTIATION PROTOCOL</h2>
+
+
+
+<p>When NA detects its node is overloaded, it will select a task (or a set of tasks) and attempt to migrate them to an alternative node or nodes. Since SAN is asynchronous, this means a single NA can run several SAN processes in parallel. In the current implementation, NA selects a number of tasks in the first step – Select Candidate Services (SCS) – and processes their allocation in parallel.</p>
+
+
+
+<p>Figure 2 visualizes this process – for simplicity, the chart presents the allocation negotiation of one task only.</p>
+
+
+
+<figure><a class="zoom" href="../img/service_migration_sequence_transparent-1600.webp"><img src="../img/service_migration_sequence_transparent-1600.webp" width="1024" height="934" alt="Sequence diagram of the five steps of service allocation negotiation." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 2. Service Allocation Negotiation</em></p>
+
+
+
+<p>SAN is a five-stage process, involving a single source node (Node Agent S), one of the system BAs and several of other nodes in the system (Node Agent A, Node Agent B and Node Agent C). When migrating-out a given task, NA at first sends a GetCandidateNodesRequest to BA to get with a set of candidate nodes where the task can potentially be migrated to. BA scores all its cached nodes and sends back the top fifteen to NA. Additionally, in order to help to avoid collisions, BA does not directly select only top candidate nodes, but instead selects them randomly from a node pool, where candidate node score is a weight, wherein higher scored nodes are selected more frequently. This design helps to avoid a situation where an identical subset of candidate nodes is repeatedly selected for a number of tasks with the same resource requirements.</p>
+
+
+
+<p>Upon receiving this list, NA sends task migration requests to all of those candidate nodes (Step 3), and waits for a given time (in this case for thirty seconds) for all replies. After this time, NA evaluates all accepted task migration responses (Step 4) and orders them in relevance order (nodes with the highest score first) and then attempts to migrate a task to a target node with top score (Step 5). If target node returns an error, the source NA will pick the next target node and attempt to migrate a task there.</p>
+
+
+
+<p>At each of these stages, the target node’s NA might reject task migration or return an error, for example when task migration is no longer possible because the current node’s resource utilization levels have increased or because the node attributes no longer match the task’s constraints. Depending on a system utilization level, such collisions might be more or less frequent. However, they are resolved at node-to-node communication level and do not impact the system performance as a whole.</p>
+
+
+
+<p>In a situation where there are insufficient candidate nodes available due to the lack of free resource levels, the BA will return candidate nodes with the ‘forced migration’ flag set to true.</p>
+
+
+
+<p>The algorithm’s five steps are explained in the following subsections, while the forced migrations feature is detailed in supplementary subsection 5.6 below.</p>
+
+
+
+<h3>5.1. STEP 1: SELECT CANDIDATE SERVICES</h3>
+
+
+
+<p>SCS routine is executed when the NA detects that the currently existing tasks are overloading its node. This step is processed on the node wholly locally. The purpose of this routine is to select the task (or set of tasks) that NA will attempt to migrate out and become stable (i.e. non-overloaded) during that process. All tasks currently running on this node are evaluated, taking into consideration various aspects, namely:</p>
+
+
+
+<ul><li>The cost of running a task on this particular node. NA will aim to have the highest node score for its own node. If removing this particular task will cause its Allocation Score (AS) to be higher, then this task is more likely to be selected. AS is calculated by Service Allocation Score (SAS) functions – see section 6 for details.</li><li>The cost of migration of a task – VM migrations cause disruptions on the Cloud system. In this research, cost is estimated by Live Migration Data Transfer formula [47] as the additional network traffic required to migrate the running VM instance to an alternative node.</li><li>The likeness to find an alternative node – the majority of tasks do not have major constraints and can be executed on a wide range of nodes. However, there are a small number of tasks with very restrictive constraints that significantly limit the number of nodes that the task can be executed on. If such a task can only be executed locally, i.e. the node has enough total resources capacity and task constraints are matched, then NA is unlikely to migrate out those tasks.</li><li>Any task which cannot be executed on a local node is compulsory selected as a candidate task. This scenario could occur if the task constraints or node attributes were updated.</li></ul>
+
+
+
+
+
+
+
+<p>NA first computes a list of compulsory candidate tasks, i.e. tasks that can no longer be executed on this node. Following this, if the remaining tasks are still overloading the node, it will select a subset of tasks to be migrated out.</p>
+
+
+
+<p>The candidate tasks selection algorithm tries to minimize the total migration cost of selected tasks, and also to achieve the highest AS for a node, under the assumption that the selected subset of candidate tasks is successfully migrated to the alternative node. In order to achieve this, the algorithm defines the Fitness Function as coded inside SCS: Fitness Function = Node Allocation Score / Total Migration Cost.</p>
+
+
+
+<p>For the above in a NP-Hard problem with a substantial search space, e.g. twenty tasks on a node, the search space size is over one million combinations. Given this, the Full Scan approach [47] will be substantially computation-intensive. Therefore, the use of metaheuristic algorithms is justified. In previously researched scheduling concept, a variant of TS has been successfully applied to solve a similar class of problems. The TS algorithm has the following properties:</p>
+
+
+
+<ul><li>It has a small memory imprint since only the list of visited solutions is maintained thorough execution;</li><li>It can be easily parallelized as a variant which is restarted multiple times;</li><li>It is very controllable through setting up a limited number of steps and number of runs;</li><li>It is stoppable, and the best-found result can be retrieved immediately.</li><li>It generally returns good results.</li></ul>
+
+
+
+
+
+
+
+<p>It was found that multiple restarts (herein a twenty-five re-run limit) with a shallow limit of steps (herein five) yield very good results, with only about 2-7% of solutions in the whole search space (i.e. selecting a subset of tasks being run on a node) being examined in each invocation. Additionally, instead of restarting the algorithm an arbitrary number of times, a stop condition for this algorithm has been implemented when the best-found solution has not been improved in a certain number of the last steps (herein six).</p>
+
+
+
+<p>A sample log entry is presented below, wherein the subset of candidate tasks is being computed:</p>
+
+
+
+<figure><a class="zoom" href="../img/step_1_log_transparent-850.webp"><img src="../img/step_1_log_transparent-850.webp" width="850" height="672" alt="Log entry listing the tasks of an overloaded node and the tasks selected for migration." loading="lazy"></a></figure>
+
+
+
+<p>Here, the thirteen tasks are being executed on node ‘2274790707’. However, the used resources exceed the node’s total resources, i.e. all tasks are utilizing 0.5598619 CPU, while the node can provide only 0.5 CPU (values are normalized). The node’s NA detects the node is overloaded and triggers the SCS routine. The SCS routine selects four tasks (here: the production task ‘6218406404-243’ and non-production tasks: ‘6251414911-1447’, ‘6251803864-88’ and ‘6251812952-159’; marked with *) which are then added to candidate tasks, and NA will attempt to migrate out this set in the next step.</p>
+
+
+
+<p>The potential reduction of used resources is an effect of removing a subset of tasks from this node: (i) CPU reserved for production tasks is potentially reduced from 0.481296 to 0.440646 which is ca. 88% utilization of total 0.5 CPU available on this node, and (ii) memory reserved for production tasks is potentially reduced from 0.219028 to 0.198338 which is ca. 80% utilization of the total 0.2493 memory available on this node. The total migration cost for this set of migrations is ca. 463.72MB.</p>
+
+
+
+<h3>5.2. STEP 2: SELECT CANDIDATE NODES</h3>
+
+
+
+<p>After selecting candidate nodes, NA sends a GetCandidateNodes request to BA. A part of this request, task information data, such as currently used resources and constraints, are sent. BA also itself caches a list of all nodes in system with their available resources and attributes. Based on this information, BA prepares a list of alternative candidate nodes for a task in request. The main objective of this process is to find alternative nodes which have the potentially highest node AS, under the assumption that the task will be migrated to a scored node. The size of this list is limited to an arbitrary value to avoid network congestion when NA will send actual migration requests query in the next step. In this implementation, it is set to fifteen candidate nodes returned in each response.</p>
+
+
+
+<p>This step is the most computing intensive of all, and represents a potential bottleneck for negotiating logic processing. BA needs to examine all system nodes, check their availability for a given task and score them accordingly. The request processing is self-contained and highly concurrent, meaning that the node scoring can be run in parallel and the final selection of top candidate nodes is run in sequence. Originally, this code was extensively profiled and improved, and designed BA to be able to run in a multi-instance mode if needed and to handle heavy usage. However, in experiments, the quoting mechanism proved to be very lightweight and the demand not that high, meaning that a single BA was sufficient to handle 12.5k nodes in the system.</p>
+
+
+
+<p>Below, a sample log entry is presented when such a list is computed and returned to a NA:</p>
+
+
+
+<figure><a class="zoom" href="../img/step_2_log_transparent-850.webp"><img src="../img/step_2_log_transparent-850.webp" width="850" height="670" alt="Log entry listing candidate nodes recommended for the migration of one task." loading="lazy"></a></figure>
+
+
+
+<p>Here, NA on node ‘97967489’ requested candidate nodes for the migration of the task ‘6251414911-740’. BA returned top candidate nodes for a given task ordered by their suitability score, i.e. fitness value. Here values returned are: 5.02779735207 for node ‘2110696959’, 4.351440488446 for node ‘2274669582’, 3.990484728735 for node ‘294847211’, 3.36826714248 for node ‘1302354’, and so on. Additionally, the last recommendations for nodes ‘257495090’ and ‘38679534’ are forced-migrations (forceMigration is set to true).</p>
+
+
+
+<p>Within the node recommendation there is additional information, such as node available resources and other metadata (not shown in listing). It is not necessary to return this extra information, but it was found to be very useful for logging and sampling purposes, and then efficient tuning of the system (for details see subsection 7.4).</p>
+
+
+
+<h3>5.3. STEP 3: SEND MIGRATION REQUESTS</h3>
+
+
+
+<p>Forced migration candidates will be always added to the list of accepted candidate nodes in the next step but with minimal scores. Each NA analyses its own node availability for a given task, i.e. both the available resources and the node’s attributes, and responds with TaskMigrationAcceptanceResponse or TaskMigrationRejectionResponse.</p>
+
+
+
+<p>Acceptance response only implies the readiness to accept a task with NA not yet allocating any resources (the resources allocation is part of task migration request process as detailed in Step 5). Additionally, TaskMigrationAcceptanceResponse message contains this node’s current resources usage levels, which are used in the next step to rescore this node, since the data from BA are less recent.</p>
+
+
+
+<h3>5.4. STEP 4: SELECT TARGET NODE</h3>
+
+
+
+<p>NA waits for a defined time, or until all candidate nodes have responded by either the acceptance or rejection of a migrated task, and computes a list of nodes that accepted this task. NA evaluates each of the accepting nodes using the Service Re-allocation Score (SRAS) function, with the assumption that the task will be re-allocated to a scored node. From this pool, a target node is then selected. The selection is weighted with node scores but still randomized, which helps to avoid conflicts when many task migrations compete for the same node.</p>
+
+
+
+<p>As noted above, all forced migration candidate nodes will be added to this list but will be selected only in last place, once all other alternative migrations attempts fail. This strategy ensures that NA always has an alternative node to offload the task. A scenario in which only one node is capable of running a given task is considered to be an error, and is reported to the system administrator. For fault-tolerance reasons, the system should always have multiple nodes able to run any given task.</p>
+
+
+
+<p>A sample log entry is presented below:</p>
+
+
+
+<figure><a class="zoom" href="../img/step_4_log_transparent-850.webp"><img src="../img/step_4_log_transparent-850.webp" width="850" height="690" alt="Log entry listing the recommendations for one task and the selected node." loading="lazy"></a></figure>
+
+
+
+<p>Here, NA on a node ‘30790115’ is selecting a target node for the migration of task ‘4844000327-3’ (with the migration cost of 101.86MB). All accepted recommendations from previous step (within thirty seconds) or forced recommendations (forceMigration is set to true) are re-scored and a single node is selected (here: node ‘3650320528’; marked with *). Then, NA sends TaskMigrationProcessRequest to initiate a task migration process itself. NA stores received candidate node recommendations in its memory in case the task migration fails, and the next target node has to be selected.</p>
+
+
+
+<p>Once the task is removed from a node, meaning it is re-allocated, and has finished its execution, is killed or crashes, all its candidate node recommendations are automatically invalidated and deleted. Additionally, candidate node recommendations expire after an arbitrary defined time, in this case three minutes. This mechanism exists in order to remove recommendations with out-dated node data. If no candidate node recommendations are left (or expire), and the node is still overloaded, the SAN process restarts from Step 1.</p>
+
+
+
+<h3>5.5. STEP 5: MIGRATION PROCESS</h3>
+
+
+
+<p>Every NA is actively listening for coming migration requests. When NA receives TaskMigrationProcessRequest, it performs a final suitability check, wherein both node’s available resources and task constraints are validated. If the forced-migration flag is set, NA ignores the existing tasks and validates the required resources against total node resources. Occasionally, the target NA can reject task migration process or migration fails. In such a scenario the algorithm returns to Step 4 and selects the next candidate node (via weighted randomized selection).</p>
+
+
+
+<p>In practice, this happens only for 6-8% of all task migration attempts (in simulated GCD workload), the majority being the result of task migration collisions where two or more tasks are being migrated to the same node. The first-to-arrive TaskMigrationProcessRequest is generally successful, meaning that Steps 4 and 5 are repeated only for the rejected migrations. There have been no observations of an increase in collisions when the larger Cloud system is simulated (up to 100k nodes, as detailed in section 7.10). This is because a single NA communicates with only a limited set of other agents, and the P2P communication model is used exclusively. This means that the communication overhead does not go up when the system size is increased.</p>
+
+
+
+<h3>5.6. FORCED MIGRATION</h3>
+
+
+
+<p>In rare circumstances, approximately 10-15 out of 10k tasks present constraints which restrict the execution of a task to a very limited number of nodes. Considering this, there is a scenario in which NA wants to migrate out a given task but is unable to find an alternative node because all suitable nodes have already been allocated to other tasks, and the majority of their resources have been utilized. In such a scenario, BA returns candidate node recommendations with a forced-migration flag set. In response, the BA can also mix non-forced migrations and forced migrations. In a worst-case scenario, all returned recommendations would be forced, but this approach ensures there is always an acceptable node to run a given task on. This prevents a starvation of the task resources, where the task is never executed.</p>
+
+
+
+<p>A forced migration flag signals that a node is capable of executing a task but that its current resources utilization levels do not allow it to allocate additional tasks, since this will cause the node to be overloaded. Forced migration forces the node to accept the task migration request while skipping the available resources check. However, task constraints are still validated, including the check if the node’s total resources are sufficient to run the task. This design helps to avoid a situation where a task has very limiting constraints and only a few nodes in the system can execute it. If those nodes have no available resources then it will not be possible to allocate a task to them, and therefore tasks will not run. As such, the nodes are forced to accept this task, which then many trigger the target node’s NA to migrate out some of its existing tasks to alternative nodes.</p>
+
+
+
+<h2>6. SERVICE ALLOCATION SCORE</h2>
+
+
+
+<p>SAS functions are a crucial part of the system, which greatly impacts global resource usage level. That is, they determine how well nodes’ resources are utilized. They are used when a new task is allocated or when a system needs to re-allocate an existing task to an alternative node.</p>
+
+
+
+<p>SAS functions evaluate how well a given task will fit a scored node system-wise by returning AS value. In this implementation, SAS input is constructed from the total node resources, the currently available node resources and the currently required resources for a given task. SAS function returns a value when a task fits the available resources on a node, and also when a node is overloaded by a task. If a node cannot fulfill a task’s constraints, the node is deemed non-suitable and the scoring function is undefined. This research concludes that node AS are failing in six separate areas:</p>
+
+
+
+<ul><li>Idle Node – a completely idle node is a special case of allocation, in which no task has been allocated to this node. Such a node could be completely shut down, resulting in lower power usage for a cluster. In this research, idle nodes are scored most highly when determining a suitable node for initial task allocation.</li><li>Super Tight Allocation (STA) – where some of the node’s resources are utilized in the 90%-100% range. STA is regarded as stable allocation; however, due to the dynamic resource usage, this is actually not a desirable scenario. Complete, or almost complete, resource usage can frequently lead to resource over-allocation, whereby one or more tasks increase their resource utilization. This experimentation has determined that leaving 10% of any given resource unutilized gives the best results since it reduces task migration but still ensures the efficient use of the system resources (see discussion in subsection 6.4).</li><li>Tight Allocation (TA) – where all node resources are utilized in the 70-90% range. This is the most desirable outcome as it promotes the best fitting allocation of tasks and, therefore, low resource wastage.</li><li>Proportional Allocation (PA) – while tight-fit is the most desirable outcome, the majority of tasks in this research consumed a small amount of each resource. Most scheduled tasks are short batch jobs which have a very short execution time. In such a scenario, it is desirable to keep proportional resources’ usage ratios on all nodes which would, therefore, generally enable nodes to fit more tasks with ease.</li><li>Disproportional Allocation (DA) – where the node’s resources are not proportionally utilized, thereby making it difficult to allocate additional tasks if required. For example, a setup where tasks on a node allocate 75% of CPU but only 20% of memory is not desirable.</li><li>Overloaded Node – when allocated resources overload the total available resources on the node. Naturally, this is an unwanted situation, and such a node is given a score of zero.</li></ul>
+
+
+
+
+
+
+
+<p>Several types of resources exist which can be utilized by the task, such as memory, CPU cycles and disk I/O operations, and so on. The model also supports artificial resources, called ‘virtual resources’ and the number of defined resources is potentially unlimited. Figure 3 visualizes AS types for the two resources (CPU and memory):</p>
+
+
+
+<figure><a class="zoom" href="../img/allocation_score_types_transparent-1600.webp"><img src="../img/allocation_score_types_transparent-1600.webp" width="1024" height="1024" alt="Chart of CPU and memory usage divided into proportional, disproportional, tight, super-tight and overloading allocations." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 3. Allocation Score types</em></p>
+
+
+
+<p>SAS function should never allow overloading allocations to take place in order to prevent a scored node to become overloaded and unstable. Additionally, during the research it was determined that STAs are very prone to over-allocate nodes and are damaging to overall system stability. Therefore, they are also accorded a score of zero. DAs increase global resource wastage and should be avoided; nevertheless, they are acceptable if none of the more desired types of AS are possible. The desirability order varies and depends on the task’s state, as discussed in subsections 6.2 and 6.3 below, while the following subsection introduces the concept of Service Allocation Lifecycle (SAL).</p>
+
+
+
+<h3>6.1. SERVICE ALLOCATION LIFECYCLE</h3>
+
+
+
+<p>Tightly fitting tasks on as few nodes as possible are beneficial for global system throughput. However, during this research the following facts were observed:</p>
+
+
+
+<ul><li>Initially, a Cloud user specifies the task’s required resources. Users tend to overestimate the amount of resources required, wasting in some cases close to 98% of the requested resource [33]. Therefore, only after the task is executed could realistic resource utilization values be expected. Allocating new tasks in a tight-fit way (i.e. TA and STA areas in Figure 3) does result in turmoil when the task is actually executed and the exact resource usages levels are logged. Therefore, the initial allocation should rather aim to distribute tasks across nodes and keep the resource utilization levels on individual nodes low (i.e. PA area in Figure 3), than pile them on the lowest possible number of nodes.</li><li>In GCD, only about 20-40% of tasks qualify as long-running tasks, meaning that they run for longer than twenty minutes [44]. The remaining scheduled tasks consisted of short-term jobs which generally have much lower resource requirements than long-running tasks. The majority of tasks are short and will not exist for long at all in the system. Therefore, it is important for an initial allocation not to spend too much time in trying to tightly fit them into available nodes.</li><li>While the majority of tasks are short-lived (up to twenty minutes), there exists a number of long-running tasks that have more demanding resource requirements, meaning that the majority of resources (55–80%) are allocated to long-lived services (ibid.). Therefore, it is more difficult to fit them into nodes, and these allocations should be much tighter to minimize global system resource waste.</li></ul>
+
+
+
+
+
+
+
+<p>Given the above reasons, the ideal scenario for a task is to be initially allocated on a lowly-utilized node, before it is gradually migrated toward more tightly-fitted allocations with other tasks.</p>
+
+
+
+<p>Originally, the MASB framework did not have distinct scoring functions for Service Initial Allocation Score (SIAS) and SRAS; a single SAS function, with the same scoring model as SRAS, was used for all allocations which resulted in lowered performance. The design was ultimately altered, and SAS function was split:</p>
+
+
+
+<ul><li>During Initial Allocation, a randomly selected BA is responsible for allocating a newly arrived task to a worker node. BA uses SIAS function (detailed in subsection 6.2) to score nodes. Only a limited number of candidate node recommendations are calculated (here: 200) before selecting the top recommendations. This is to prevent scoring routine calculations from processing for too long. The limit of 200 applies only to non-forced recommendations for matching nodes.</li><li>A once allocated (and running) task can be re-allocated to an alternative node if necessary. In such a scenario NA of a node which the task is being executed is responsible for finding a candidate node. Both NA and BA use SRAS function (detailed in subsection 6.3) to score candidate nodes. Similar to calculating recommendations for new tasks, as an additional optimization, only a limited number of candidate node recommendations are calculated before selecting the top recommendations. However, because this routine is invoked much less frequently, two thousand nodes are analyzed. The two thousand limit applies only to non-forced recommendations for matching nodes.</li></ul>
+
+
+
+
+
+
+
+<p>MASB uses a network of BAs to provide a set of the best candidate nodes (nodes with the highest AS) to allocate the task. However, some applications such as Big Data frameworks often send multiples of an identical task in a batch. Those tasks execute the same program and have the same (or very similar) resource requirements. As such, a limited set of nodes will be highly scored and may result in a multiple repeated allocations requests to the same node over a very short period of time. To prevent this phenomenon, the pool of candidate nodes is randomly shuffled each time BA receives a request.</p>
+
+
+
+<figure><a class="zoom" href="../img/service_allocation_lifecycle_transparent-1600.webp"><img src="../img/service_allocation_lifecycle_transparent-1600.webp" width="1007" height="1023" alt="Initial allocation by broker agents, followed by re-allocations negotiated between nodes." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 4. Service Allocation Lifecycle</em></p>
+
+
+
+<h3>6.2. SERVICE INITIAL ALLOCATION SCORE</h3>
+
+
+
+<p>As explained in the subsection above, in order to minimize the impact of Cluster user’s overestimating resource requirements, the initial allocation should attempt to spread tasks widely across all system nodes. Therefore, when initially allocating existing tasks, candidate nodes should be scored in the following order: PA, TA and finally DA.</p>
+
+
+
+<p>In this implementation, the SIAS function for two resource types (CPU and memory) was used. Figure 5 is a graphical representation of SIAS function:</p>
+
+
+
+<figure><a class="zoom" href="../img/score_function_D1_transparent-1000.webp"><img src="../img/score_function_D1_transparent-1000.webp" width="1000" height="1000" alt="Surface plot of a score function that is highest at low CPU and memory usage." loading="lazy"></a></figure>
+
+
+
+<p>Three separate areas can be noticed:</p>
+
+
+
+<ul><li>Lower-left (the highest score) – this promotes PA, which will leave resource utilization at a low level or proportionately used.</li><li>Upper-right corner (the medium score) – this promotes TA, where tasks on this node will closely utilize all its resources.</li><li>The upper-left and lower-right corners (the lowest score) – these DAs will leave one resource utilized almost fully and the other resource wasted.</li></ul>
+
+
+
+
+
+
+
+<p>It should be noted that the maximum resource usage is 90%, and that values above this level are in an undesired STA’s area (and have zero AS). The following SIAS function was used:</p>
+
+
+
+<figure><a class="zoom" href="../img/function_1_transparent-1600.webp"><img src="../img/function_1_transparent-1600.webp" width="1024" height="337" alt="SIAS score formula with the definitions of its parameters." loading="lazy"></a></figure>
+
+
+
+<p>Additionally, negative score values are adjusted to zero (to prevent the selection of a node). It should be noted that the SIAS is calculated exclusively from user-defined resource requirements since the actually-used resource requirements are unknown before the task execution actually starts.</p>
+
+
+
+<h3>6.3. SERVICE RE-ALLOCATION SCORE</h3>
+
+
+
+<p>This research has found that the best throughput results are achieved when tasks are packed tightly into available nodes, i.e. where global resource utilization is the highest. The best fit scenario, where the task fully utilizes 90% of all available resources on a node, is scored the highest. Therefore, when migrating existing tasks, candidate nodes should be scored in the following order: TA, PA, then DA.</p>
+
+
+
+<p>Like the SIAS function presented in 6.2, the SRAS function for two resource types (CPU and memory) was used. Figure 6 is a graphical representation of SRAS function:</p>
+
+
+
+<figure><a class="zoom" href="../img/score_function_C2_transparent-1000.webp"><img src="../img/score_function_C2_transparent-1000.webp" width="1000" height="1000" alt="Surface plot of a score function that is highest at high CPU and memory usage." loading="lazy"></a></figure>
+
+
+
+<p>Three separate areas can be noticed:</p>
+
+
+
+<ul><li>Upper-right corner (the highest score) – this promotes TA, where tasks on this node will closely utilize all its resources.</li><li>Lower-left (the medium score) – this promotes PA that will leave resource utilization at a low level or proportionately used.</li><li>The upper-left and lower-right corners (the lowest score) – these DAs will leave one resource utilized almost fully and the other resource wasted.</li></ul>
+
+
+
+
+
+
+
+<p>In this implementation, the following SRAS was used:</p>
+
+
+
+<figure><a class="zoom" href="../img/function_2_transparent-1600.webp"><img src="../img/function_2_transparent-1600.webp" width="1024" height="58" alt="SRAS score formula." loading="lazy"></a></figure>
+
+
+
+<p>with the exceptions of F_STEEP where a value of 500 was used and F_BIAS where a value of 0.6 was used; the parameter definitions are the same as in SIAS function in subsection 6.2)</p>
+
+
+
+<p>As can be observed visually, SRAS is a mirror image to the SIAS function (presented in Figure 5). The main difference is changing the score bias (i.e. F_BIAS parameter) which shifts the peak score point from (0,0) to (90,90) (percentage of utilized resources), and which relates to the change in the most desirable AS from PA to TA.</p>
+
+
+
+<p>It should be noted that the SRAS is calculated exclusively from actually-allocated resource requirements. User-defined resource requirements are evaluated as part of the Resource Usage Spikes (RUS) routine, explained in detail below.</p>
+
+
+
+<h3>6.4. RESOURCE USAGE SPIKES</h3>
+
+
+
+<p>Occasionally, a task might instantly increase its resource usage as the result of sudden increase of a demand for a task; at such times, a node should have the capacity to immediately accommodate this request, without needing to migrate the task to an alternative node (since this takes time). In such a situation, other VMs running on this machine can be paused or killed to let the VM instance executing this task instantly allocate more resources.</p>
+
+
+
+<figure><a class="zoom" href="../img/usage_heavy_memory_transparent-1600.webp"><img src="../img/usage_heavy_memory_transparent-1600.webp" width="1024" height="997" alt="Bar charts of required and used CPU and memory on nodes." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 7. Production vs. non-production allocated resources</em></p>
+
+
+
+<p>As such, an additional feature was implemented in MASB to handle RUS. Aside from checking the actually-used resources for tasks and ensuring that the node has the capacity to support it, the system also calculates the maximum possible resource usage of all production tasks based on user-defined resource requirements, as well as making sure that the node has the capacity to support all production tasks at their full resource utilization. This constraint is limited only to production jobs since VMs running non-production jobs can be suspended without disturbing business operations.</p>
+
+
+
+<p>The introduction of RUS constraint adds another dimension to the task allocations’ logic. Figure 7 visualizes how user-defined resource requirements for production tasks and actually-used resources for all tasks are integrated. In this 60-node sample (a single bar represents one node), approximately half the nodes have a very high CPU user-defined allocation for production tasks, while the real usage is much lower. It should be noted that while memory usage stays proportionally high thorough the GCD workload, the gaps between the requested and the actually-used memory are much smaller. This is a relatively common pattern for GCD workload.</p>
+
+
+
+<p>While RUS do not occur frequently, they do have the significant potential to destabilize an affected node. Table 2 represents the average frequency of RUS in examined GCD workload traces with ca. 12.5k nodes and ca. 140k tasks being continuously executed by them (with different RUS thresholds examined):</p>
+
+
+
+<figure><a class="zoom" href="../img/resource_usage_spikes_transparent-1294.webp"><img src="../img/resource_usage_spikes_transparent-1294.webp" width="1024" height="242" alt="Table of average and peak resource usage spikes per minute for thresholds from 5% to 25%." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 2. Resource Usage Spike frequencies</em></p>
+
+
+
+<p>Here, while running a simulation based on replaying the original Borg’s allocation decisions (as detailed in subsection 7.7), the RUS threshold of 10%, i.e. whenever there was a greater than 10% increase in the overall node resource utilizations levels in any of the monitored resources, was breached 212 times per minute on average, with a peak of 4362 breaches.</p>
+
+
+
+<p>In this research, a threshold of 10% was selected for the experimental simulations as an overall good balance between efficiently allocating nodes’ resources and, at the same time, leaving the running tasks enough headroom for occasional activity spikes. Generally, lower thresholds resulted in many task migrations (and thus incurred additional task migration costs), and the thresholds above 10% were not utilizing resources effectively (the system throughput was lowered). Consequently, the SAS functions were tuned to allocate up to 90% of all available resources on the node (as seen in Figure 3) which seem to give the best overall results.</p>
+
+
+
+<p>RUS are a significant design consideration, and a misconfiguration might lead to multiple premature terminations of the tasks and suboptimal performance of the system. Google’s engineers implemented a custom resource reservation strategy using a variant of step moving average, as detailed by John Wilkes in a presentation during the GOTO 2016 conference in Berlin [55].</p>
+
+
+
+<h2>7. EXPERIMENTAL RESULTS</h2>
+
+
+
+<p>The previously developed AGOCS framework was used as the base of the experimental simulation. AGOCS is a very detailed simulator which provides a multiple of parameters and logical constraints for simulated jobs. The scope of the available variables is very broad, including memory page cache hit and instructions per CPU cycle; however, in this project simulations were based on the following assumptions:</p>
+
+
+
+<ul><li>Requested (by user) and realistic (monitored) resources’ utilization levels for memory and CPU;</li><li>Detailed timing of incoming tasks and any changes in available nodes (within one-minute cycles);</li><li>Nodes attributes and attributes’ constraints defined for tasks (as specified in GCD workload traces).</li></ul>
+
+
+
+
+
+
+
+<p>This level of detail comes at the price of extensive computing power requirements. While dry simulation itself can run on a typical desktop machine, adding layers of scheduling logic, agents’ states and inter-system communication requires a significant increase in processing time. In order to realistically and correctly simulate scheduling processes on a Cloud system, the Westminster University HPC Cluster was used.</p>
+
+
+
+<h3>7.1. TEST ENVIRONMENT AND CODE PROFILING</h3>
+
+
+
+<p>The MASB prototype was initially developed on a personal desktop, but as the size and level of detail of the simulations grew, it was necessary to move to a Cluster environment where more computing power was available.  </p>
+
+
+
+<p>In experiments, MASB allocated all available forty CPU cores on HPC machine and used them continuously at 60% to 80%. The MASB process allocated ca. 7GB of memory. It is difficult to measure exactly how much computing power was spent on supporting activities such as simulating messaging interactions between agents, i.e. enqueuing and dequeuing messages to and from Akka actors. However, after tuning exercises of the default configuration, the Akka Actors framework proved to be quite resilient. It is estimated that the framework’s processing did not take up more than 10-15% of the total CPU time, with the relatively lightweight AGOCS simulator framework consuming about 15-25% of all CPU time. As an interesting note, Akka’s optional Thread-pool executor performed noticeably better on the test HPC machines than on the default Fork-join-pool executor, which is based on a work-stealing pattern.</p>
+
+
+
+<p>However, in a truly multi-core environment, a different approach was required – one which focused on minimizing context switches frequency and average CPU idle time across all available cores. Once the MASB framework was moved into the Cluster environment, the ‘pidstat’ command tool was used to gather statistics, before the refactor and fine-tune framework so as to achieve better parallelism. During MASB simulations, the typical observed context switches frequency was ca. 500-700 per second per thread, which is comparable with a fully loaded webserver [29].</p>
+
+
+
+<p>Interestingly, Google’s BorgMaster process, which manages a single cell in the production environment for one computing cell, uses 10–14 CPU cores and up to 50GB of memory. The statistics presented are valid for an intensely utilized computing cell, for example one which completes more than 10k tasks per minute on average [51].</p>
+
+
+
+<h3>7.2. TESTABLE DESIGN</h3>
+
+
+
+<p>Building a framework which fully simulates the Google computing cell from GCD traces has been previously recognized as a challenging task, where there are many aspects to consider [2][45][64]. GCD traces contain details of nodes, including their resources, attributes and historical changes in their values. Traces also contain corresponding parameters for tasks, such as user-defined and actually-used resources, as well as attributes’ constraints. This has created a multi-dimensional domain with a range of relations which has resulted in complex error-prone implementation. In order to mitigate the risk of coding errors, especially during rapid iterations, a number of programming practices were used:</p>
+
+
+
+<ul><li>A comprehensive test units suite was developed, along with prototype code. Test units were executed upon every build to catch errors before being deployed to production. This software engineering pattern allowed for a rapid development of prototype and helped to maintain the high code quality;</li><li>A number of sanity checks were built into the runtime logic, such as checking whether the task’s constraints could be matched to any node’s attributes within the system and checking whether the total of all scheduled tasks’ resources exceeded the computing cell compatibilities;</li><li>Recoverable logic flow was implemented for both NA and BA. In the case of various errors such as division by zero or null pointer exceptions, the error is logged but the agent continues to run;</li><li>Keeping a separate error log file with the output of all warnings and errors was a considerable help in terms of resolving bugs.</li></ul>
+
+
+
+
+
+
+
+<p>The implementation of the above features gave high confidence in terms of realizing a good quality and reasonably bug-free code.</p>
+
+
+
+<h3>7.3. PLATFORM OUTPUTS</h3>
+
+
+
+<p>Adding detailed logging features to MASB has proved surprisingly difficult. Due to the highly parallel nature of the simulated Cloud environment, an enormous number of log messages were generated upon each simulation, making it difficult to analyze the behavior of tested algorithms. In addition, writing and flushing log streams caused pauses in simulation. Switching to a Logback framework designed with a focus on concurrent writes provided a solution to this problem, although it was necessary to split the data into distinct log files in order to improve readability, e.g. separate errors from algorithms’ output data. The following outputs were used:</p>
+
+
+
+<ul><li>Logging – in order to fine-tune MASB, excessive logging routines were implemented. All messages, counters and errors are logged to four types of log-files: /logs/*.log files – standard log outputs containing all logs messages and also samples; /logs/*-error.log – errors and corrupted data exceptions are written to separate files to help with debugging and troubleshooting; /logs/*-ticks.csv – CSV files with periodically generated overall system stats, such as the number of idle and overloaded nodes, number of migration attempts, global resources-allocation ratio, and so on; /usage/*.csv – detailed node usage stats and task allocations are written periodically to a file, that is, every hundred minutes of simulation time.</li><li>Sampling – while examining every decision process in MASB simulation is virtually impossible, frequent and recurrent analysis of the details and values was useful for fine-tuning the system and the scoring functions. Not all the details of every single decision process were logged, rather just a small percentage of all invocations. In the current implementation, the following items are sampled: (i) the selection of overloading tasks by the NA, ca. 1 sample per 50 invocations (a sample is presented in 5.1); (ii) the scoring and selection of candidate nodes by the BA, ca. 1 sample per 5k invocations (see log entry in 5.2) and (iii) the selection of the target node from the candidate node list, ca. 1 sample per 5k invocations (as listed in subsection 5.4).</li></ul>
+
+
+
+
+
+
+
+<p>Sampling proved to be one of the most important logging features implemented.</p>
+
+
+
+<h3>7.4. SYSTEM EVOLUTIONS AND OPTIMIZATIONS</h3>
+
+
+
+<p>In order to achieve high resources utilization and low resources waste, several enhancements were implemented and then fine-tuned, including:</p>
+
+
+
+<ul><li>Limiting the number of candidate nodes returned from BA to fifteen, and introducing the forced migrations feature (subsection 5.6);</li><li>Fine-tuning SCS routine to maintain the balance between migration cost and the node allocation score, which refers to finding the right combination of steps of the TS algorithm, as well as its termination depth;</li><li>Splitting the SAS function into SIAS and SRAS and then limiting the number of candidate nodes examined in those functions (200 and 2k respectively);</li><li>Adjusting input parameters for SIAS and SRAS functions, namely values for F_BIAS, F_STEEP and F_FLOOR for the best results based on samples logged (subsections 6.2 and 6.3);</li><li>Adding the timestamp parameter to the candidate node recommendations, and regularly removing those which have expired. In scenarios where the task migration request is repeatedly refused, this mechanism forces NA to disregard the results of old calculations and request newly scored recommendations from BAs. In this implementation, the recommendation’s age threshold was set to three minutes (simulation time) with lower values not yielding better results (see subsection 5.4).</li></ul>
+
+
+
+
+
+
+
+<h3>7.5. TEST SIMULATIONS SETUP</h3>
+
+
+
+<p>During the later stages of the development of the MASB prototype, several simulations were continuously run. They were frequently paused, tuned and then resumed to see whether a given tweak would improves the results. This methodology allowed the research to progress at a good speed while simultaneously iterating a number of ideas and tweaks. Therefore, the testing process did not have noticeable stages, but instead the stages blended into each other. This said, it is possible to logically split the testing into four main areas:</p>
+
+
+
+<ul><li>Benchmarking – GCD workload traces also contain actual Google’s Borg scheduler task allocations. In the Borg’s simulation, MASB will replay all recorded events, mirroring task allocations as per the Google scheduler, i.e. not using its own scheduling logic. This simulation was used as a controlling run in order to test the system, and also as a benchmark to compare results with the original allocations.</li><li>Throughput – secondly, MASB was tested to identify whether it was capable of allocating the same workload as Borg system. The size of the workload was then increased gradually in 2% steps while preserving the configuration of the system nodes. To ensure the correctness of results, another technique, called ‘cell compaction’ [51] was used in which, instead of adding additional tasks, the system nodes were removed. The results were then compared to the original GCD workload.</li><li>Migration Cost – thirdly, this batch of experiments focused on migration costs incurred via use of VM-LM. A collection of different SAS functions and their variants were tried in order to research their impact on total migration cost while allocating the given workload.</li><li>Scalability – finally, the MASB simulation was run with multiplies of GCD workload in order to test the scalability limits of the designed solution. Although this step was the least work-intensive, it took the longest time to perform.</li></ul>
+
+
+
+
+
+
+
+<p>As noted in [64], simulating GCD workload is not a trivial task. The main challenge when running such large and complex simulations is the demand for computation power and the continuous processing. During this experiment, the AGOCS framework was modified to also allow the testing of computing cells larger than 12.5k. This was achieved by duplicating randomly selected existing tasks and their events, for example ‘Create Task A event from GCD workload trace files’ will create events AddTaskWorkloadEvent events for task A and A’. This feature is based on the hashcode of object’s ID, which is a constant value.</p>
+
+
+
+<p>The largest experiments simulated a single Cloud computing cell with 100k nodes and required nine months of uninterrupted processing on one of the University of Westminster HPC cluster’s nodes. At this juncture, it should be noted that early simulations often fail due to unforeseen circumstances, such as NAS detachment or network failure. One solution to this was to frequently save snapshots of the state of the simulation and to keep a number of previous snapshots in case of write file failure.</p>
+
+
+
+<h3>7.6. ALLOCATION SCORE RATIOS</h3>
+
+
+
+<p>Clearly, when examining the suitability of load balancing, the key parameter is the number of overloaded nodes, which should be kept to minimum. It was found that replaying GCD traces using Google’s original Borg’s allocation decisions results in up to 0.5% of nodes being overloaded in a simulated one-minute period. It was assumed that this phenomenon was the result of delayed and compacted resource usage statistics, which were recorded and averaged over ten-minute periods. As such, in further experiments this ratio was used as an acceptable error margin.</p>
+
+
+
+<p>The second researched property was how nodes were distributed among allocation score types during simulations. Therefore, each experiment recorded a number of nodes with each allocation score type, and averaged them out over the simulation period. The set of normalized values for STA, TA, PA and DA are referred to as Allocation Score Ratios (ASR). Idle Nodes and Overloaded Nodes are discussed separately, and they are excluded from the ASR. The ASR values describe how well the Cluster is balanced, that is, how well nodes are balanced as a whole group.</p>
+
+
+
+<p>The ASR values are used to describe the experimental results presented in the subsections below to highlight the differences in how various load balancing strategies perform under a GCD workload.</p>
+
+
+
+<p>The most dominant AS was PA, meaning that each of the node’s resources is utilized between 0% and 70%. Ca. 68% of all the cluster’s nodes are found within these parameters, which is the direct result of their initial allocation using SIAS function. The second biggest group, ca. 22% of all servers, are nodes allocated disproportionally in which one or more resources are highly used but the other resources are relatively idle. The remainder of the nodes have either an STA or TA allocation score type. The PA to DA ratio of roughly 3:1 is characteristic for a typical workload as recorded in GCD traces and processed by MASB.</p>
+
+
+
+<p>Figure 9 chart visualizes the AS distribution during a month-long simulation. The horizontal axis is the measure of time and the vertical axis represents the number of nodes having a particular allocation type (as per colored legend). The chart also highlights two periods of low and elevated workload, marked A and B respectively:</p>
+
+
+
+<ul><li>During the low workload period (A), SIAS function can schedule most newly-arriving tasks to relatively unused nodes, thereby successfully preserving their resource usage proportions. As such, the number of PAs increases while the number of DAs decreases. Existing long-running services continue to run uninterrupted on their nodes, and so the ratio of STA to TA remains flat.</li><li>During an elevated workload period (B), SIAS function is unable to find relatively unused nodes anymore. It thus selects lower quality allocations, resulting in a decrease in PAs. Due to the scarcity of resources, tasks are also re-allocated more frequently by SRAS function. This results in tighter fit allocations, which is seen as an increase in STAs and TAs counts.</li></ul>
+
+
+
+
+
+
+
+<p>This cycle is repeated thorough cluster activity, wherein MASB balances the workload. The subsections which follow describe several implemented optimizations and their rationales, as well as the experimental results and a commentary on them.</p>
+
+
+
+<figure><a class="zoom" href="../img/allocation_scores_MASB_month_annotated_transparent-1600.webp"><img src="../img/allocation_scores_MASB_month_annotated_transparent-1600.webp" width="1024" height="769" alt="Chart of node allocation score types over one month with MASB." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 8. MASB – Allocation Scores distribution (12.5k nodes)</em></p>
+
+
+
+<h3>7.7. BENCHMARK</h3>
+
+
+
+<p>Given that GCD traces have a complicated structure and contain a vast amount of data, only rarely are they analyzed to the full extent of their complexity. MASB design shares similarities with BorgMaster in areas such as constraining tasks, defining memory and CPU cores as resources, using scoring functions for candidate node selection, and handling RUS. It also closely follows the lifecycle of tasks as presented in [19]. As things stand, there is no publicly available literature which contains descriptions of similar experiments which could be compared with the simulation results of MASB. Therefore, the closest comparable results are the original Borg’s allocation decisions that were recorded in GCD traces. For the purposes of this research, it was decided that they be used as a benchmark for the results from MASB’s experiments.</p>
+
+
+
+<p>Both simulations processed full month-long GCD traces. The average values were used because MASB simulation works in one-minute intervals while GCD traces provide usage statistics in ten-minute windows that occasionally overlap. Given this, peak or median values were not accurate.</p>
+
+
+
+<p>To highlight differences in workings between the MASB and Google Borg algorithms, Figure 9 presents the AS distribution during the period recorded in GCD (replayed Google’s Borg allocation events). In comparison to the experimental data presented in Figure 8, MASB behaves more organically during periods of low and elevated workload. This is especially visible during the period of elevated workload (B) where MASB managed to preserve a better ratio of PA to DA Nodes than Google’s Borg. This behavior is the result of allowing a given task to be re-allocated during its execution, meaning that MASB can dynamically shape its workload and improve the health of its allocations. This feature also allows greater flexibility in altering the requirements of running tasks, in which the load balancer attempts to offload an alternative node.</p>
+
+
+
+<figure><a class="zoom" href="../img/allocation_scores_Google_month_annotated_transparent-1600.webp"><img src="../img/allocation_scores_Google_month_annotated_transparent-1600.webp" width="1024" height="769" alt="Chart of node allocation score types over one month with Google Borg." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 9. Borg – Allocation Scores distribution (12.5k nodes)</em></p>
+
+
+
+<p>Table 3 directly compares ASR parameters of both pre-recorded Google’s Borg and MASB simulations:</p>
+
+
+
+<figure><a class="zoom" href="../img/benchmark_tests_transparent-820.webp"><img src="../img/benchmark_tests_transparent-820.webp" width="820" height="622" alt="Table comparing node allocations of Borg and MASB." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 3. Benchmark results – Borg and MASB</em></p>
+
+
+
+<p>The listed ASR values highlight the differences in Borg and MASB workings:</p>
+
+
+
+<ul><li>Idle Nodes – Borg’s design has a definite advantage over MASB because Borg’s schedulers can access the shared cluster’s state and iterate over the complete set of system nodes. MASB relies on a network of BAs, each of which has only partial information about the cluster’s state. Therefore, a subset of idle nodes might never be scored, even if they represent the best allocation for a given task.</li><li>STA and TA Nodes – in both systems, under normal workload conditions, incoming tasks are reasonably well distributed between the nodes. Only ca. 10% of all system nodes register higher resource usage scores, when at least one of resource utilization levels crosses 90%. The exact scoring algorithm of Google’s Borg has not been disclosed, but the results suggest a degree of similarity to the SIAS function.</li><li>PA and DA Nodes – the ratio of PAs to DAs is visibly different in Borg and MASB. Borg’s original scheduling decisions had a ratio of roughly 3:2, meaning that for every three proportionally allocated nodes in the system, there were two nodes that were disproportionately allocated. MASB managed to achieve a better ratio of 3:1, suggesting that the use of SIAS and SRAS scoring functions together with VM-LM feature can potentially create a more balanced scheduling system.</li></ul>
+
+
+
+
+
+
+
+<p>Given the superior ratio of PA to DA nodes as measured, and the possibility of increased throughput, the next experiment focused on processing increased workload.</p>
+
+
+
+<h3>7.8. THROUGHPUT TESTS</h3>
+
+
+
+<p>The MASB framework has been designed as a general solution for balancing workload in a decentralized computing system. After numerous iterations, MASB was eventually able to schedule the entire GCD workload, with additional tasks also added.</p>
+
+
+
+<p>Table 4 presents a comparison of the results with different workload sizes:</p>
+
+
+
+<figure><a class="zoom" href="../img/throughtput_tests_1_transparent-1566.webp"><img src="../img/throughtput_tests_1_transparent-1566.webp" width="1024" height="569" alt="Table of node allocations for workloads from 100% to 106% of the original." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 4. Throughput results (100%-106% workload)</em></p>
+
+
+
+<p>As demonstrated above, MASB was able to schedule, on average, an additional ca. 2.6k tasks per minute (ca. 2% more tasks). Further tuning was unable to improve those results, with workload sizes greater than 102% increasing the number of overloaded nodes above the defined threshold of 0.5%.</p>
+
+
+
+<p>To further ensure the correctness of the attained results, another set of experiments was run in parallel. Here, instead of multiplying the original GCD workload, the random machines were removed from the cluster until the workload could no longer be fitted. This method, known as ‘cell compaction’, is suggested in [51] for simulations with GCD traces.</p>
+
+
+
+<p>Similar to the previously detailed experiments which had augmented workload, even when the cluster size was reduced to ca. 98% of its original size (242 nodes being removed), the original GCD workload could still be fitted without breaching the 0.5% limit of overloaded nodes.</p>
+
+
+
+<p>On average, GCD traces utilize ca. 40-50% of the globally available CPUs and ca. 60-70% of globally available memory while continuously guaranteeing ca. 85% of CPUs and ca. 70% of memory to production tasks to handle RUS. It should be noted that Borg’s scheduling routines have been perfected following decades of work by a team of brilliant Google engineers. The conclusion of this research is that, it is hard to substantially improve this impressive result given those constraints. Although the throughput of the original Google Scheduler could not be significantly improved, the results from both methods of evaluation show the benefits of using VM-LM to fit additional tasks in an already very tightly-fitted cluster.</p>
+
+
+
+<p>Table 5 details those experimental results:</p>
+
+
+
+<figure><a class="zoom" href="../img/throughtput_tests_2_transparent-1566.webp"><img src="../img/throughtput_tests_2_transparent-1566.webp" width="1024" height="522" alt="Table of node allocations for cluster sizes from 100% down to 97% of the original." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 5. Throughput results (97%-100% cluster)</em></p>
+
+
+
+<h3>7.9. MIGRATION COST</h3>
+
+
+
+<p>The MASB framework relies on a VM-LM feature to balance workload by moving running tasks across Cloud nodes. While the VM-LM process is reasonably cheap in terms of the computing power, it does incur a non-trivial cost on the Cloud’s infrastructure. In order to avoid excessive networks transfers, NAs carefully decide which tasks will be migrated out from a given node. To score candidate tasks, the SCS function is used which takes the task’s estimated migration cost into consideration as well as released resources (see 5.1 for more details).</p>
+
+
+
+<p>Unexpectedly, when searching for ways to lower the total migration cost, although modifications of SCS function seemed to be the most palpable place to start, significantly better results were not obtained. Based on experience from previous experiments, it was discovered that the biggest reduction in task migrations was achieved by improving the quality of the initial task allocation. Therefore, further experimentation focused on testing variants and combinations of the score functions.</p>
+
+
+
+<p>As previously mentioned, initially MASB implemented a single SAS function which prioritized the scattering of tasks among nodes. With introduction of SAL (detailed in subsection 6.1), the SAS function was split into SIAS and SRAS functions biased toward opposite allocation types, namely PA and TA. However, during the study of the impact of frequent re-allocations on the total migration cost, it was found that those scoring functions can be further improved by introducing GAIN variants. Figure 10 presents the evolutions of scoring functions:</p>
+
+
+
+<figure><a class="zoom" href="../img/scoring_functions_evolution_transparent-1600.webp"><img src="../img/scoring_functions_evolution_transparent-1600.webp" width="1024" height="319" alt="Diagram showing SIAS and SRAS derived from SAS, each with a variant based on relative gains." loading="lazy"></a></figure>
+
+
+
+<p><em>Figure 11. Scoring functions evolution</em></p>
+
+
+
+<p>The GAIN variants of SIAS and SRAS functions are defined here as SIAS_GAIN and SRAS_GAIN respectively SIAS_GAIN=SIAS(T’)-SIAS(T) and SRAS_GAIN=SRAS(T’)-SRAS(T), where T is the current set of allocated tasks, and T’ is the candidate set of allocated tasks on a given node. Additionally, cases when a node would lower its AS as a result of migrations have a zero score.</p>
+
+
+
+<p>In the GAIN variants of scoring functions, the relative AS gains are prioritized over the absolute AS values for an individual node. For example, given the scenario in which the task migration to node A would change its AS from 0.1 to 0.4 (a 300% gain), while the same task could also be migrated to node B, changing its AS from 0.4 to 0.6 (a 50% gain), the former option will be selected as yielding a higher gain (since 300% is greater than 50%) regardless of the potentially higher absolute score value of node B.</p>
+
+
+
+<p>The combination of SIAS_GAIN and SRAS functions was most efficient, i.e. the total average migration cost as well as the average cost per task migration were lowest, while ASR remained virtually unchanged. Nonetheless, the good results were also yielded with the combination of SIAS and SRAS. Table 6 presents the results under the variants of the scoring functions:</p>
+
+
+
+<figure><a class="zoom" href="../img/gain_functions_transparent-1566.webp"><img src="../img/gain_functions_transparent-1566.webp" width="1024" height="501" alt="Table comparing migration cost and node allocations for four pairs of scoring functions." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 6. Results comparison of SAS, SIAS and SRAS (migration cost)</em></p>
+
+
+
+<p>The experiment showed that focusing on the node AS’s absolute value as well as value gain are both viable strategies during the initial task allocation (with the former being relatively better). However, it is the selection of the task re-allocation strategy that is crucial and should be dedicated to maximizing the absolute value of the node’s allocation score. As mentioned previously, the majority of tasks scheduled on the GCD cluster are short-lived batch jobs which tend not to have high resource requirements [44]. As such, there is no need to carefully fit them to a node. As a result of their limited time on the cluster, the chance of re-allocation is low. Long-running services, however, should be fitted tightly onto available nodes and continue to run there due to the additional cost of further re-allocations because of the typically large amounts of used memory.</p>
+
+
+
+<h3>7.10. SCALABILITY STUDY</h3>
+
+
+
+<p>The final step in the experiments was to examine the scalability of the MASB framework. Due to the simulation’s high computational requirements, its one-minute time slices were split into ‘rounds’, in which every NA could both respond to migration requests as well as send its own requests, although sent requests would be unanswered until the next ‘round’. This meant that the simulated scenarios were as realistic as possible while also emulating massive Cloud installations.</p>
+
+
+
+<p>Such a long simulation was necessary in order to achieve reliable and quality results. The month-long GCD workload traces were produced by an actual Cluster system and contain many real-world scenarios which would not be possible to synthesize in any other way. Special thanks are due to University of Westminster IT staff which provided a massive help and support during those experiments.</p>
+
+
+
+<p>Table 7 demonstrates the results achieved through the multiplication (here: two, four and eight times) of the original GCD workload; it also highlights the lack of changes in ASR values:</p>
+
+
+
+<figure><a class="zoom" href="../img/scalability_tests_transparent-1600.webp"><img src="../img/scalability_tests_transparent-1600.webp" width="1024" height="483" alt="Table of node allocations for cluster sizes from 12.5k to 100k nodes." loading="lazy"></a></figure>
+
+
+
+<p><em>Table 7. Scalability tests – 12.5k, 25k, 50k and 100k nodes</em></p>
+
+
+
+<p>MASB was able to orchestrate a cell size of 100k without a noticeable scalability cost and without crossing the limit of 0.5% overloaded nodes. With the current MASB framework implementation, the simulation of this size took around nine months on a single node of the University of Westminster.</p>
+
+
+
+<p>Google has never disclosed the size of their largest cluster, but it has been noted in [51] that Borg computing cells are similarly sized to the clusters managed by Microsoft’s Apollo system, which have in excess of 20k nodes [7]. A 12.5k node cells in GCD traces have been described as ‘average’ or ‘median’, cells with fewer than 5k nodes have been called ‘small’ or ‘test’ [51]. Additionally, [51] gives an example of a larger cell C, which is 150% the size of cell A and therefore also approximately 20k nodes. As such, in this research it is assumed that the computing cell of the large Borg is around 20-25k nodes.</p>
+
+
+
+<p>Therefore, as demonstrated, the designed multi-agent load balancing strategy scaled beyond the original GCD workload without incurring noticeable scalability costs. The paradigm of offloading the scheduling logic onto nodes themselves has the following benefits: (i) it enables the implementation of more complex scheduling schemas as the nodes resources can be used for that purpose; (ii) the computing power dedicated to cluster orchestration increases together with the Cluster size (so allowing for greater scalability); and, (iii) limits the amount of communications required to maintain up-to-date Cluster state information. The result of such a schema is the ability to enlarge the computing cells to the sizes of 100k nodes while preserving a good throughput and performance.</p>
+
+
+
+<h2>8. SUMMARY AND CONCLUSIONS</h2>
+
+
+
+<p>The primary challenge when sequencing a queue of tasks on a cluster is to fit them tightly so as to reduce resource usage gaps. The scheduling algorithm attempts to reduce the situations where a resource on a given node is overly un-utilized at the same time that other resources on that node are mostly allocated. It is extremely important to shrink the gaps in resource utilization and to allocate them proportionally, especially when initially scheduling new tasks which tend to have balanced resource requirements.</p>
+
+
+
+<p>Fitting objects of different volumes into a finite number of containers is known as a ‘bin-packing’ problem, and belongs to class of NP-Hard problems. The traditional way of solving NP-Hard problems are metaheuristic algorithms. However, experiments in [49] demonstrated that although metaheuristic algorithms yield good solutions, they do not scale well to the required number of nodes in a Cloud system.</p>
+
+
+
+<p>Alternative solutions and a large number of optimizations can be devised, such as caching computed solutions and then retrieving them based on task similarity, multiple concurrent schedulers working on a single data store, and pre-allocating resources for the whole task batches [51]. However, these solutions and optimizations still incur substantial computational costs, and it is inevitable that any model where the head node processes all scheduling logic by itself will eventually work less effectively when the cluster size grows and the frequency of incoming tasks increases.</p>
+
+
+
+<p>The MASB framework offers an alternative approach to task allocations in that all the actual processing of scheduling logic is offloaded to nodes themselves. This framework uses loose coupling at every stage of its scheduling flow, meaning that scheduling decisions are made only on locally-cached knowledge and all communication between nodes is kept to minimum. Each node tries to increase its AS by selecting and offloading tasks, with the assumption being that by bettering individual ASs, the global system performance will be improved. This design also takes advantage of the VM-LM feature, where a running program within a VM instance can be migrated on the fly to an alternative node without stopping a program execution.</p>
+
+
+
+<p>Design of this schema created a set of new challenges, such as selecting alternative nodes with limited and non-current knowledge about the state of other nodes, estimating the VM-LM cost of migrating a running program, understanding the classifying and scoring functions of the allocation type of a node, and designing the stateless node-to-node communication protocol, to identify just a few.</p>
+
+
+
+<p>In this research, realistic (i.e. pre-recorded) workload traces from GCD were used and were run on the AGOCS framework described above as a very detailed simulation. The costs involved were the substantial computing power required to run experiments as well as time, in that a single simulation run took about a month on a forty-core (twenty physical cores + HT siblings) machine. In order to benchmark the research results, original scheduling decisions made by Google’s Borg scheduler are examined which are also part of GCD traces. This generated statistics such as total resource usage, the number of idle nodes and production-allocated resources.</p>
+
+
+
+<p>When examining GCD traces, it is important to note that Google’s engineers did a phenomenal job in first designing and then iteratively improving the Borg system. Incoming tasks are packed very tightly and, although production jobs always have additional resources available to them within defined requirements’ limits, the spare resources are efficiently recycled for low priority jobs. Google Cluster has been built upon hardware without direct support for virtualization, meaning that its orchestrating software design had to accommodate this limitation. This research should be considered an as-if scenario and assumes the availability of the VM-LM feature to shuffle running tasks within a Cluster.</p>
+
+
+
+<p>In this research, there was only limited success in terms of improving the throughput of executed tasks on a simulated computing cell. This was mainly due to the constraints arising from handling RUS. During throughput tests, the MASB achieved a similar level as Google’s Borg, understood here as the total number of executed tasks. During the progressively more intensive workload, ASR values indicated a degradation in the quality of allocations so that eventually the throughput could be improved by a margin of 2%. However, MASB could achieve higher scalability and run multiple sizes of examined computing cell without noticeable scalability costs. Simulations up to 100k nodes from GCD were tested, yielding relatively comparable results when run with smaller instances of simulations.</p>
+
+
+
+<h3>8.1. APPLICATIONS OF TECHNOLOGY</h3>
+
+
+
+<p>In late 2017, a team of marketing experts from IBM estimated that the world generates roughly 2.5 million TBs of data per day, with 90% of all data having been created in the past few years alone [1]. With novel technologies emerging, new devices and sensors being connected, the data growth rate will accelerate even more. To process such vast data streams, new distributed computing models are being designed. In recent years, the trend for software development has been toward Big Data systems and Machine Learning algorithms, specifically:</p>
+
+
+
+<ul><li>Big Data systems are characterized by a high degree of parallelism. A typical Big Data system design is based on a distributed file system, where nodes have the dual function of storing data as well as processing it. One program in such a system might need to crunch tens of TBs of data split across thousands of nodes. Even with the ideal allocation of Big Data tasks, where every node is processing data from local storage, a single machine would still need to process GBs of data. In order to speed up this time-consuming process, the partial datasets can be split even further and processed on more nodes;</li><li>Machine Learning is yet another rapidly developing area where there is high demand for computing power. The training algorithms for deep neural networks require multiple iterations over datasets, and the recent research is shifting toward greater parallelism. However, important algorithms such as k-means clustering, alternating least squares, and logistic regression are already very suited to run in parallel. Open Source libraries such as Google’s TensorFlow and Spark’s MLlib, and the affordability of specialized clusters (e.g. Google’s Cloud TPU) makes it easy for businesses as well as researchers to utilize those technologies to enhance their offerings. It can certainly be argued that industries will be adopting Machine Learning in order to increase competitiveness.</li></ul>
+
+
+
+
+
+
+
+<p>Therefore, the organizations which employ those modern technologies are highly likely to build computing cells with even more inter-connected nodes in the near future. To manage larger computing cells, more scalable workload orchestration technologies are required, such as the presented MASB prototype. Experiments have shown that MASB design can run a workload on a large Cloud system (100k nodes) with a throughput comparable to Google’s Borg system. It should be noted that larger computing cells are also more economical – Google’s Borg demonstrated [51] that running a mixed-workload consisting of short-lived batch jobs and long-running services as well as production and non-production jobs on the same cluster is not only possible, but allows to utilize of available resources more efficiently. Essentially, resource usage gaps are reduced. Therefore, industries such as financials, health or even government, could make monetary savings if their processing centers were joined and more heterogenous workload was introduced in those clusters. MASB is a good candidate for such an integration.</p>
+
+
+
+<h3>8.2. FUTURE DIRECTIONS</h3>
+
+
+
+<p>Although the experimental results prove that it is feasible to deploy the presented decentralized architecture in a live environment, there are several possible other improvements, as listed below:</p>
+
+
+
+<ul><li>During experimentations, several nodes remained idle. This effect was a result of iterating only a limited number of nodes while computing a candidate node’s set for a given task migration. A potential solution to this issue is a separate size-limited list of relatively under-utilized nodes which would be compulsorily scored each time a BA is issued a GetCandidateNodesRequest request. Such a list could be exchanged separately between BAs;</li><li>The SCS routine (Step 1 in the SAN protocol) is triggered only when the NA detects that its node is overloaded. However, the system could employ a more proactive approach in which the NA would periodically try to offload its tasks in order to improve its AS, even if the node is stable. This would create a secondary mechanism to distribute the load, which would potentially reduce resource utilization gaps even further. However, this feature would also place additional pressure on BAs and, as such, needs to be carefully balanced;</li><li>In a real-world system it is expected that a number of nodes will experience failure. NA’s AI module could maintain a set of blacklisted nodes which repeatedly did not respond to requests. Such a set could be shared with BAs, similar to the way it is implemented in Fuxi [63], and presented to system administrators.</li><li>The MASB prototype does not address fault-tolerance, which is an important aspect of Cloud design. This feature could be realized in multiple ways, such as running cloned instances of tasks, periodically saving process checkpoints, and ensuring the applications’ state is synchronized across all its instances. The fault tolerance could also be improved by implementing service/node anti-affinity scheduling strategies where a scheduler tries to allocate replicas of a given service to possibly distanced nodes. In critical failure scenarios, such programs have a greater chance to survive and continue operations. For example, the Kubernetes scheduler implements anti-affinity scoring functions, which gives higher priority to nodes not running services from the same application [24];</li><li>Resource usage quotas per user, group or other entity, would make another welcome feature. This is something which is often present in commercial Cluster schedulers. However, it would also require adding an accountancy module with a decentralized dataset in order to maintain scalability. The same mechanism could be used to throttle the submissions of new tasks so as to not extend the Cluster’s capabilities;</li><li>The proposed design does not account for task priorities, meaning that tasks are only split into production and non-production groups. Production tasks have committed resources which, under normal circumstances, are guaranteed to be available. However, during critical system-wide failures, such as a power failure or network infrastructure collapse, the system should degrade gracefully (as opposed to an uncontrolled crash). In scenarios where the current workload cannot be sustained, the system should shut down lower priority tasks first and use the remaining available nodes to offload high-priority tasks;</li><li>In this project, it is assumed that NAs and BAs agents are continuously running without breakdowns. Nevertheless, agents are also a piece of software, meaning that they are prone to bugs and errors. As a possible improvement to detect and restore hung agents, a hierarchy model could be introduced in which an agent supervises a number of other agents and restarts them if necessary. This concept is similar to the Akka Actors implementation [41] in which a parent actor manages the failures of its children. Additionally, a hierarchy of BAs could be used to propagate the cluster’s state knowledge in a more efficient manner;</li><li>MASB does not attempt to implement locality optimization when the task’s part of a distributed file is processed faster if accessed locally. Currently, GCD task descriptions contain only restrictions which disallow nodes that the task could be executed on. However, adding optional metadata, such as the ID of the distributed file’s part, could prioritize a set of nodes and improve the overall cluster performance. This functionality is featured in some of the Big Data frameworks;</li><li>Even though the experimental results presented are of good quality, they suggest a number of potential improvements, especially in locating and then scheduling tasks to idle nodes. One possible improvement could be sharing vector idle nodes between all BAs, and then compulsory prioritizing them over utilized nodes;</li><li>The Cloud architectures’ design is moving toward greater use of Virtual Containers (VC) such as Docker. At the time of writing, Docker does not fully support LM – the integration with Checkpoint/Restore In Userspace tool does not allow the migration of a running application to the alternative container on the fly. Instead, the user must copy checkpoint files and restore them on an alternative node (cold migration). However, the available literature describes early experiments with LM feature [62] and the working prototype was demonstrated in a presentation during the OpenStack Summit 2016 conference in Barcelona (Estes and Murakami, 2016). Once LM becomes the part of mainstream technology, the load balancing strategy presented in this research could be adapted to use VCs;</li><li>MASB estimates the task migration cost, and considers this value when selecting which tasks to migrate out from a node. However, it does not calculate the fact that neighboring nodes (e.g. those in the same server rack) might offer much faster transfer rates than more remote nodes. Therefore, adjusting the task migration cost by the nodes’ distances could improve the overall cluster performance.</li></ul>
+
+
+
+
+
+
+
+<p>The suggested directions of future study and possible expansions as listed above have the potential to improve the results of this research. Nevertheless, the focus of this paper was to research and design a feasible strategy for managing and balancing a workload within a virtualized Cloud system, an objective which has been achieved.</p>
+
+
+
+<h2>REFERENCES</h2>
+
+
+
+<p>[1]  “10 Key Marketing Trends for 2017 and Ideas for Exceeding Customer Expectations.” IBM Marketing Cloud. November 29, 2017. Available from: https://www-01.ibm.com/common/ssi/cgi-bin/ssialias?htmlfid=WRL12345USEN</p>
+
+
+
+<p>[2]  Abdul-Rahman, Omar Arif, and Kento Aida. “Towards understanding the usage behavior of Google cloud users: the mice and elephants phenomenon.” In Cloud Computing Technology and Science (CloudCom), 2014 IEEE 6th International Conference on, pp. 272-277. IEEE, 2014.</p>
+
+
+
+<p>[3]  Agnetis, Allesandro, Pitu B. Mirchandani, Dario Pacciarelli, and Andrea Pacifici. “Scheduling problems with two competing agents.” Operations research 52, no. 2 (2004): 229-242.</p>
+
+
+
+<p>[4]  Baker, Kenneth R., and J. Cole Smith. “A multiple-criterion model for machine scheduling.” Journal of scheduling 6, no. 1 (2003): 7-16.</p>
+
+
+
+<p>[5]  Barsness, Eric L., David L. Darrington, Ray L. Lucas, and John M. Santosuosso. “Distributed job scheduling in a multi-nodal environment.” U.S. Patent 8,645,745, issued February 4, 2014.</p>
+
+
+
+<p>[6]  Bigham, John, and Lin Du. “Cooperative negotiation in a multi-agent system for real-time load balancing of a mobile cellular network.” In Proceedings of the second international joint conference on Autonomous agents and multiagent systems, pp. 568-575. ACM, 2003.</p>
+
+
+
+<p>[7]  Boutin, Eric, Jaliya Ekanayake, Wei Lin, Bing Shi, Jingren Zhou, Zhengping Qian, Ming Wu, and Lidong Zhou. “Apollo: Scalable and Coordinated Scheduling for Cloud-Scale Computing.” In OSDI, vol. 14, pp. 285-300. 2014.</p>
+
+
+
+<p>[8]  Brazier, Frances MT, Frank Cornelissen, Rune Gustavsson, Catholijn M. Jonker, Olle Lindeberg, Bianca Polak, and Jan Treur. “A multi-agent system performing one-to-many negotiation for load balancing of electricity use.” Electronic Commerce Research and Applications 1, no. 2 (2002): 208-224.</p>
+
+
+
+<p>[9]  Brenner, Walter, Rüdiger Zarnekow, and Hartmut Wittig. “Intelligent software agents: foundations and applications.” Springer Science &amp; Business Media, 2012.</p>
+
+
+
+<p>[10] Brooks, Chris, Brian Tierney, and William Johnston. “JAVA agents for distributed system management.” LBNL Report (1997).</p>
+
+
+
+<p>[11] Buyya, Rajkumar. “High Performance Cluster Computing: Architectures and Systems, Volume I.” Prentice Hall, Upper SaddleRiver, NJ, USA 1 (1999): 999.</p>
+
+
+
+<p>[12] Cao, Junwei, Daniel P. Spooner, Stephen A. Jarvis, and Graham R. Nudd. “Grid load balancing using intelligent agents.” Future generation computer systems 21, no. 1 (2005): 135-149.</p>
+
+
+
+<p>[13] Castelfranchi, Cristiano. “Guarantees for autonomy in cognitive agent architecture.” In International Workshop on Agent Theories, Architectures, and Languages, pp. 56-70. Springer, Berlin, Heidelberg, 1994.</p>
+
+
+
+<p>[14] Chavez, Anthony, Alexandros Moukas, and Pattie Maes. “Challenger: A multi-agent system for distributed resource allocation.” In Proceedings of the first international conference on Autonomous agents, pp. 323-331. ACM, 1997.</p>
+
+
+
+<p>[15] Gensereth, Michael R., and Steven P. Ketchpel. “Software agents.” Communications of the ACM 37, no. 7 (1994): 48.</p>
+
+
+
+<p>[16] Gentzsch, Wolfgang. “Sun grid engine: Towards creating a compute power grid.” In Cluster Computing and the Grid, 2001. Proceedings. First IEEE/ACM International Symposium on, pp. 35-36. IEEE, 2001.</p>
+
+
+
+<p>[17] Goodwin, Richard. “Formalizing properties of agents.” Journal of Logic and Computation 5, no. 6 (1995): 763-781.</p>
+
+
+
+<p>[18] Guilfoyle, Christine, and Ellie Warner. “Intelligent agents: The new revolution in software.” Ovum, 1994.</p>
+
+
+
+<p>[19] Hellerstein, Joseph L., W. Cirne, and J. Wilkes. “Google Cluster Data.” Google Research Blog. January 7, 2010.</p>
+
+
+
+<p>[20] Hindman, Benjamin, Andy Konwinski, Matei Zaharia, Ali Ghodsi, Anthony D. Joseph, Randy H. Katz, Scott Shenker, and Ion Stoica. “Mesos: A Platform for Fine-Grained Resource Sharing in the Data Center.” In NSDI, vol. 11, no. 2011, pp. 22-22. 2011.</p>
+
+
+
+<p>[21] Ilie, Sorin, and Costin Bădică. “Multi-agent approach to distributed ant colony optimization.” Science of Computer Programming 78, no. 6 (2013): 762-774.</p>
+
+
+
+<p>[22] Jones, James Patton, and Cristy Brickell. “Second evaluation of job queuing/scheduling software: Phase 1 report.” Technical Report NAS-97-013, NASA Ames Research Center, 1997.</p>
+
+
+
+<p>[23] Kim, Gu Su, Kyoung-in Kim, and Young Ik Eom. “Dynamic load balancing scheme based on Resource reservation for migration of agent in the pure P2P network environment.” In International Conference on AI, Simulation, and Planning in High Autonomy Systems, pp. 538-546. Springer, Berlin, Heidelberg, 2004.</p>
+
+
+
+<p>[24] Lewis, Ian, and David Oppenheimer. “Advanced Scheduling in Kubernetes”. Kubernetes.io. Google, Inc. March 31, 2017. Available from: https://kubernetes.io/blog/2017/03/advanced-scheduling-in-kubernetes</p>
+
+
+
+<p>[25] Liu, Howard T., and John A. Silvester. “Dynamic resource allocation scheme for distributed heterogeneous computer systems.” U.S. Patent 5,031,089, issued July 9, 1991.</p>
+
+
+
+<p>[26] Liu, Peng, and Lixin Tang. “Two-agent scheduling with linear deteriorating jobs on a single machine.” In International Computing and Combinatorics Conference, pp. 642-650. Springer Berlin Heidelberg, 2008.</p>
+
+
+
+<p>[27] Long, Qingqi, Jie Lin, and Zhixun Sun. “Agent scheduling model for adaptive dynamic load balancing in agent-based distributed simulations.” Simulation Modelling Practice and Theory 19, no. 4 (2011): 1021-1034.</p>
+
+
+
+<p>[28] Marey, Omar, Jamal Bentahar, Ehsan Khosrowshahi-Asl, Khalid Sultan, and Rachida Dssouli. “Decision making under subjective uncertainty in argumentation-based agent negotiation.” Journal of Ambient Intelligence and Humanized Computing 6, no. 3 (2015): 307-323.</p>
+
+
+
+<p>[29] Mechalas, John. “Performance Impact of Intel® Secure Key on OpenSSL.” Intel Corporation. July 24, 2012. Available from: https://software.intel.com/en-us/articles/performance-impact-of-intel-secure-key-on-openssl</p>
+
+
+
+<p>[30] Milano, Michela, and Andrea Roli. “MAGMA: a multiagent architecture for metaheuristics.” IEEE Transactions on Systems, Man, and Cybernetics, Part B (Cybernetics) 34, no. 2 (2004): 925-941.</p>
+
+
+
+<p>[31] Monteserin, Ariel, J. Andrés Díaz-Pace, Ignacio Gatti, and Silvia Schiaffino. “Agent Negotiation Techniques for Improving Quality-Attribute Architectural Tradeoffs.” Advances in Practical Applications of Cyber-Physical Multi-Agent Systems: The PAAMS Collection, vol. 10349 (2017): 183-195.</p>
+
+
+
+<p>[32] Montresor, Alberto, Hein Meling, and Ozalp Babaoglu. “Messor: Load-balancing through a swarm of autonomous agents.” In AP2PC, vol. 2, pp. 125-137. 2002.</p>
+
+
+
+<p>[33] Moreno, Ismael Solis, Peter Garraghan, Paul Townend, and Jie Xu. “An approach for characterizing workloads in google cloud to derive realistic resource utilization models.” In Service Oriented System Engineering (SOSE), 2013 IEEE 7th International Symposium on, pp. 49-60. IEEE, 2013.</p>
+
+
+
+<p>[34] Nguyen, Ngoc Thanh, Maria Ganzha, and Marcin Paprzycki. “A consensus-based multi-agent approach for information retrieval in internet.” In International Conference on Computational Science, pp. 208-215. Springer, Berlin, Heidelberg, 2006.</p>
+
+
+
+<p>[35] Nong, Q. Q., T. C. E. Cheng, and C. T. Ng. “Two-agent scheduling to minimize the total cost.” European Journal of Operational Research 215, no. 1 (2011): 39-44.</p>
+
+
+
+<p>[36] Nwana, Hyacinth S. “Software agents: An overview.” The knowledge engineering review 11, no. 3 (1996): 205-244.</p>
+
+
+
+<p>[37] Othman, Sarah Ben, Hayfa Zgaya, Mariagrazia Dotoli, and Slim Hammadi. “An agent-based Decision Support System for resources’ scheduling in Emergency Supply Chains.” Control Engineering Practice 59 (2017): 27-43.</p>
+
+
+
+<p>[38] Perez-Gonzalez, Paz, and Jose M. Framinan. “A common framework and taxonomy for multicriteria scheduling problems with interfering and competing jobs: Multi-agent scheduling problems.” European Journal of Operational Research 235, no. 1 (2014): 1-16.</p>
+
+
+
+<p>[39] Isard, Michael, Vijayan Prabhakaran, Jon Currey, Udi Wieder, Kunal Talwar, and Andrew Goldberg. “Quincy: fair scheduling for distributed computing clusters.” In Proceedings of the ACM SIGOPS 22nd symposium on Operating systems principles, pp. 261-276. ACM, 2009.</p>
+
+
+
+<p>[40] Reddy, Reddivari Himadeep, Sri Krishna Kumar, Kiran Jude Fernandes, and Manoj Kumar Tiwari. “A Multi-Agent System based simulation approach for planning procurement operations and scheduling with multiple cross-docks.” Computers &amp; Industrial Engineering 107 (2017): 289-300.</p>
+
+
+
+<p>[41] Roestenburg, Raymond, Rob Bakker, and Rob Williams. “Akka in action.” Manning Publications Co., 2015.</p>
+
+
+
+<p>[42] Sargent, P. “Back to school for a brand new ABC.” The Guardian (March, 12), no. 3 (1992): 12-28.</p>
+
+
+
+<p>[43] Schaerf, Andrea, Yoav Shoham, and Moshe Tennenholtz. “Adaptive load balancing: A study in multi-agent learning.” Journal of artificial intelligence research 2 (1995): 475-500.</p>
+
+
+
+<p>[44] Schwarzkopf, Malte, Andy Konwinski, Michael Abd-El-Malek, and John Wilkes. “Omega: flexible, scalable schedulers for large compute clusters.” In Proceedings of the 8th ACM European Conference on Computer Systems, pp. 351-364. ACM, 2013.</p>
+
+
+
+<p>[45] Sharma, Bikash, Victor Chudnovsky, Joseph L. Hellerstein, Rasekh Rifaat, and Chita R. Das. “Modeling and synthesizing task placement constraints in Google compute clusters.” In Proceedings of the 2nd ACM Symposium on Cloud Computing, p. 3. 2011.</p>
+
+
+
+<p>[46] Shi, Dongcai, Jianwei Yin, Wenyu Zhang, Jinxiang Dong, and Dandan Xiong. “A distributed collaborative design framework for multidisciplinary design optimization.” In International Conference on Computer Supported Cooperative Work in Design, pp. 294-303. Springer, Berlin, Heidelberg, 2005.</p>
+
+
+
+<p>[47] Sliwko, Leszek, and Vladimir Getov. “Transfer Cost of Virtual Machine Live Migration in Cloud Systems.” University of Westminster. Technical Report. November, 2017: 1-21.</p>
+
+
+
+<p>[48] Sliwko, Leszek, and Vladimir Getov. “AGOCS – Accurate Google Cloud Simulator Framework.” In Scalable Computing and Communications Congress, 2016 Intl IEEE Conferences, pp. 550-558. IEEE, 2016.</p>
+
+
+
+<p>[49] Sliwko, Leszek, and Vladimir Getov. “A Meta-Heuristic Load Balancer for Cloud Computing Systems.” In Computer Software and Applications Conference, 2015 IEEE 39th Annual, vol. 3, pp. 121-126. IEEE, 2015.</p>
+
+
+
+<p>[50] Tuong, N. Huynh, Ameur Soukhal, and J-C. Billaut. “Single-machine multi-agent scheduling problems with a global objective function.” Journal of Scheduling 15, no. 3 (2012): 311-321.</p>
+
+
+
+<p>[51] Verma, Abhishek, Luis Pedrosa, Madhukar Korupolu, David Oppenheimer, Eric Tune, and John Wilkes. “Large-scale cluster management at Google with Borg.” In Proceedings of the Tenth European Conference on Computer Systems, p. 18. ACM, 2015.</p>
+
+
+
+<p>[52] Wang, Cheng, Qianlin Liang, and Bhuvan Urgaonkar. “An empirical analysis of amazon ec2 spot instance features affecting cost-effective resource procurement.” ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS) 3, no. 2 (2018): 6.</p>
+
+
+
+<p>[53] Wang, Gong, T. N. Wong, and Xiaohuan Wang. “A hybrid multi-agent negotiation protocol supporting agent mobility in virtual enterprises.” Information Sciences 282 (2014): 1-14.</p>
+
+
+
+<p>[54] Weiss, Gerhard. “Multiagent Systems. 2nd edition.” MIT Press. 2013</p>
+
+
+
+<p>[55] Wilkes, John. “Cluster Management at Google with Borg.” GOTO Berlin 2016. November 15, 2016.</p>
+
+
+
+<p>[56] Wooldridge, Michael, and Nicholas R. Jennings. “Intelligent agents: Theory and practice.” The knowledge engineering review 10, no. 2 (1995): 115-152.</p>
+
+
+
+<p>[57] Wyai, Loh Chee, Cheah WaiShiang, and Marlene Valerie AiSiok Lu. “Agent Negotiation Patterns for Multi Agent Negotiation System.” Advanced Science Letters 24, no. 2 (2018): 1464-1469.</p>
+
+
+
+<p>[58] Xydas, Erotokritos, Charalampos Marmaras, and Liana M. Cipcigan. “A multi-agent based scheduling algorithm for adaptive electric vehicles charging.” Applied energy 177 (2016): 354-365.</p>
+
+
+
+<p>[59] Yang, Yongjian, Yajun Chen, Xiaodong Cao, and Jiubin Ju. “Load balancing using mobile agent and a novel algorithm for updating load information partially.” In Lecture Notes in Computer Science 3619, pp. 1243-1252. 2005.</p>
+
+
+
+<p>[60] Yin, Yunqiang, Shuenn-Ren Cheng, T. C. E. Cheng, Wen-Hung Wu, and Chin-Chia Wu. “Two-agent single-machine scheduling with release times and deadlines.” International Journal of Shipping and Transport Logistics 5, no. 1 (2013): 75-94.</p>
+
+
+
+<p>[61] Yoo, Andy B., Morris A. Jette, and Mark Grondona. “Slurm: Simple linux utility for resource management.” In Workshop on Job Scheduling Strategies for Parallel Processing, pp. 44-60. Springer, Berlin, Heidelberg, 2003.</p>
+
+
+
+<p>[62] Yu, Chenying, and Fei Huan. “Live migration of docker containers through logging and replay.” In Advances in Computer Science Research, 3rd International Conference on Mechatronics and Industrial Informatics, pp. 623-626. Atlantis Press, 2015.</p>
+
+
+
+<p>[63] Zhang, Zhuo, Chao Li, Yangyu Tao, Renyu Yang, Hong Tang, and Jie Xu. “Fuxi: a fault-tolerant resource management and job scheduling system at internet scale.” Proceedings of the VLDB Endowment 7, no. 13 (2014): 1393-1404.</p>
+
+
+
+<p>[64] Zhu, Xiaomin, Chao Chen, Laurence T. Yang, and Yang Xiang. “ANGEL: Agent-based scheduling for real-time tasks in virtualized clouds.” IEEE Transactions on Computers 64, no. 12 (2015): 3389-3403.</p>
+
+
+
+
+					</div><aside aria-label="Technology areas"><div class="slider"><div class="slide on"><h2><a href="../cloud-computing/">CLOUD COMPUTING</a></h2>
+    
+    <p>
+    	</p>
+<figure class="center"><img src="../img/cloudcomputing_icon-450.webp" width="225" height="225" alt="Cloud Computing" loading="lazy"></figure>
+
+
+
+<p class="center">We have worked on many applications which take advantage of cheap and scalable computing power offered by Cloud providers such as Amazon. We offer advice on API, and how it can be integrated into your existing flow.</p>
+    
+        
+  </div><div class="slide"><h2><a href="../algorithmics/">ALGORITHMICS</a></h2>
+    
+    <p>
+    	
+</p><figure class="center"><img src="../img/algorithmics_icon-1-450.webp" width="225" height="225" alt="Algorithmics" loading="lazy"></figure>
+
+
+
+<p class="center">Studying and designing better algorithms and computing methods is one of the key elements of research and science. We have practical expertise which includes PhD-level knowledge on sophisticated and complex algorithms.</p>
+    
+        
+  </div><div class="slide"><h2><a href="../project-management/">PROJECT MANAGEMENT</a></h2>
+    
+    <p>
+    	
+</p><figure class="center"><img src="../img/projectmanagement_icon-450.webp" width="225" height="225" alt="Project Management" loading="lazy"></figure>
+
+
+
+<p class="center">Our senior team members are well-versed in creating and maintaining sophisticated applications. We do this using practical and proven Agile methods. We are dedicated to continuously improving the way we create solutions which our users love. </p>
+    
+        
+  </div><div class="slide"><h2><a href="../high-performance-computing/">HIGH-PERFORMANCE COMPUTING</a></h2>
+    
+    <p>
+    	
+</p><figure class="center"><img src="../img/cluster_icon-450.webp" width="225" height="225" alt="High-Performance Computing" loading="lazy"></figure>
+
+
+
+<p class="center">We have worked with HPC machines
+where standard programming techniques fail and parallel programming models are
+needed. We have also used complete distributed computing frameworks and low-level
+code optimizations to achieve very substantial speedups.</p>
+    
+        
+  </div><div class="slide"><h2><a href="../functional-programming/">FUNCTIONAL PROGRAMMING</a></h2>
+    
+    <p>
+    	
+</p><figure class="center"><img src="../img/functionalprogramming_icon-450.webp" width="225" height="225" alt="Functional Programming" loading="lazy"></figure>
+
+
+
+<p class="center">The Functional Programming
+paradigm has taken the IT world by storm, and it is still growing in importance.
+Our experts have vast experience in both using functional programming languages
+to develop services as well as to create whole systems.</p>
+    
+        
+  </div><div class="dots"></div></div></aside></main>
+<footer><div class="wrap"><div><a href="https://aws.amazon.com/partners/"><img src="../img/aws_partner_network_transparent-325.webp" width="325" height="90" alt="AWS Partner Network" loading="lazy"></a></div><div><a href="https://www.ibm.com/certify/"><img src="../img/ibm_cert_transparent-250.webp" width="250" height="123" alt="IBM Certified Technical Professionals" loading="lazy"></a></div><div><a href="https://education.oracle.com/oracle-certified-master-java-ee-5-enterprise-architect/trackp_164"><img src="../img/oracle_cert_transparent-480.webp" width="480" height="279" alt="Oracle Certified Master, Java EE 5 Enterprise Architect" loading="lazy"></a></div><ul><li><a href="../about/">ABOUT</a></li><li><a href="../blog/">BLOG</a></li><li><a href="../privacy-policy/">PRIVACY POLICY</a></li><li><a href="../contact/">CONTACT</a></li></ul></div></footer>
+<script src="../site.js"></script>
+</body>
+</html>
